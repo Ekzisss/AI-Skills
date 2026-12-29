@@ -1,0 +1,4704 @@
+[
+  {
+    "slug": "knife-hit",
+    "name": "Knife Hit",
+    "developer": "Ketchapp",
+    "genre": "arcade",
+    "orientation": "portrait",
+    "tone": "dark",
+    "art_style": "flat-vibrant",
+    "hud_pattern": "minimal-corner-counters",
+    "nav_pattern": "single-tap-play-overlay",
+    "button_style": "chunky-rounded-3d-lip",
+    "typography": "bold-display-outlined",
+    "monetization_ui": "rewarded-revive-and-skin-shop",
+    "dominant_colors": [
+      "#04414b",
+      "#08243b",
+      "#d8bd6d",
+      "#033745"
+    ],
+    "key_takeaway": "Ultra-clean deep teal bg; top-left score, top-center stage dots + boss sword icon, top-right apple currency; bottom-left vertical remaining-knives silhouette stack (spent=dark, ready=bright cyan).",
+    "screenshots": [],
+    "rating": 4.62,
+    "screens": []
+  },
+  {
+    "slug": "archero",
+    "name": "Archero",
+    "developer": "HABBY",
+    "genre": "hybrid-casual",
+    "orientation": "portrait",
+    "tone": "balanced",
+    "art_style": "stylized-cartoon-glossy",
+    "hud_pattern": "top-xp-bar-stage-and-pause",
+    "nav_pattern": "5-tab-bottom-nav-meta-hub",
+    "button_style": "beveled-3d-lip-glow",
+    "typography": "bold-cartoon-thick-stroke",
+    "monetization_ui": "3-currency-top-bar-battle-pass-offers",
+    "dominant_colors": [
+      "#17215a",
+      "#638ec4",
+      "#3d5b9c",
+      "#e5e1c4"
+    ],
+    "key_takeaway": "Gold-standard hybrid-casual UI: 5-tab bottom nav (Shop/Gear/World/Talents/Events), 3-card roguelite ability modal with amber banner and high-contrast vector icons, top XP bar.",
+    "screenshots": [],
+    "rating": 4.67,
+    "screens": []
+  },
+  {
+    "slug": "survivor-io",
+    "name": "Survivor!.io",
+    "developer": "HABBY",
+    "genre": "hybrid-casual",
+    "orientation": "portrait",
+    "tone": "balanced",
+    "art_style": "stylized-cartoon-glossy",
+    "hud_pattern": "top-xp-bar-stage-and-pause",
+    "nav_pattern": "5-tab-bottom-nav-meta-hub",
+    "button_style": "beveled-3d-lip-glow",
+    "typography": "bold-cartoon-thick-stroke",
+    "monetization_ui": "3-currency-top-bar-battle-pass-offers",
+    "dominant_colors": [
+      "#8a7c75",
+      "#87544e",
+      "#3d3b45",
+      "#a9a07e"
+    ],
+    "key_takeaway": "High-energy comic stroke UI; floating damage numbers with heavy outlines, top-center survival timer + boss HP bar, 3-card skill select modal with star evolution icons.",
+    "screenshots": [],
+    "rating": 4.73,
+    "screens": []
+  },
+  {
+    "slug": "vampire-survivors",
+    "name": "Vampire Survivors",
+    "developer": "Poncle",
+    "genre": "arcade",
+    "orientation": "portrait",
+    "tone": "balanced",
+    "art_style": "flat-vibrant",
+    "hud_pattern": "minimal-corner-counters",
+    "nav_pattern": "single-tap-play-overlay",
+    "button_style": "chunky-rounded-3d-lip",
+    "typography": "bold-display-outlined",
+    "monetization_ui": "rewarded-revive-and-skin-shop",
+    "dominant_colors": [
+      "#666864",
+      "#5c5f5b",
+      "#4d443e",
+      "#b2a992"
+    ],
+    "key_takeaway": "Retro pixel-framed dark panels; top-full-width XP bar, top-left weapon/passive icon grid (6+6), crisp high-contrast gold & kill counters.",
+    "screenshots": [],
+    "rating": 4.61,
+    "screens": []
+  },
+  {
+    "slug": "subway-surfers",
+    "name": "Subway Surfers",
+    "developer": "Sybo Games ApS",
+    "genre": "arcade",
+    "orientation": "portrait",
+    "tone": "balanced",
+    "art_style": "flat-vibrant",
+    "hud_pattern": "minimal-corner-counters",
+    "nav_pattern": "single-tap-play-overlay",
+    "button_style": "chunky-rounded-3d-lip",
+    "typography": "bold-display-outlined",
+    "monetization_ui": "rewarded-revive-and-skin-shop",
+    "dominant_colors": [
+      "#33caf4",
+      "#713137",
+      "#8f837a",
+      "#cdf2e2"
+    ],
+    "key_takeaway": "Chunky comic-bevel UI; top-right score + multiplier pill, top-left coin/hoverboard counters, massive bright green PLAY button on live 3D start screen.",
+    "screenshots": [],
+    "rating": 4.64,
+    "screens": []
+  },
+  {
+    "slug": "temple-run-2",
+    "name": "Temple Run 2",
+    "developer": "Imangi Studios, LLC",
+    "genre": "arcade",
+    "orientation": "portrait",
+    "tone": "balanced",
+    "art_style": "flat-vibrant",
+    "hud_pattern": "minimal-corner-counters",
+    "nav_pattern": "single-tap-play-overlay",
+    "button_style": "chunky-rounded-3d-lip",
+    "typography": "bold-display-outlined",
+    "monetization_ui": "rewarded-revive-and-skin-shop",
+    "dominant_colors": [
+      "#89d2ef",
+      "#584d40",
+      "#7d8a90",
+      "#cdb994"
+    ],
+    "key_takeaway": "Weathered stone/gold thematic frame; top-left power meter fill bar, top-right distance & coin counters, pause button safely tucked top-right.",
+    "screenshots": [],
+    "rating": 4.49,
+    "screens": []
+  },
+  {
+    "slug": "geometry-dash",
+    "name": "Geometry Dash",
+    "developer": "RobTop Games AB",
+    "genre": "arcade",
+    "orientation": "landscape",
+    "tone": "dark",
+    "art_style": "flat-vibrant",
+    "hud_pattern": "minimal-corner-counters",
+    "nav_pattern": "single-tap-play-overlay",
+    "button_style": "chunky-rounded-3d-lip",
+    "typography": "bold-display-outlined",
+    "monetization_ui": "rewarded-revive-and-skin-shop",
+    "dominant_colors": [
+      "#83003e",
+      "#d60172",
+      "#9d014e",
+      "#c40066"
+    ],
+    "key_takeaway": "Ultra-minimal in-game HUD (optional top progress bar + pause); vibrant neon bevel menu buttons with iconic big green Play triangle center.",
+    "screenshots": [],
+    "rating": 4.58,
+    "screens": []
+  },
+  {
+    "slug": "fruit-ninja",
+    "name": "Fruit Ninja®",
+    "developer": "Halfbrick Studios",
+    "genre": "arcade",
+    "orientation": "landscape",
+    "tone": "dark",
+    "art_style": "flat-vibrant",
+    "hud_pattern": "minimal-corner-counters",
+    "nav_pattern": "single-tap-play-overlay",
+    "button_style": "chunky-rounded-3d-lip",
+    "typography": "bold-display-outlined",
+    "monetization_ui": "rewarded-revive-and-skin-shop",
+    "dominant_colors": [
+      "#472814",
+      "#684224",
+      "#a9975c",
+      "#27170c"
+    ],
+    "key_takeaway": "Diegetic dojo wood/scroll UI; top-left sliced score with fruit icon, top-right 3 red X lives indicators, zero buttons obstructing swipe playfield.",
+    "screenshots": [],
+    "rating": 4.74,
+    "screens": []
+  },
+  {
+    "slug": "jetpack-joyride",
+    "name": "Jetpack Joyride",
+    "developer": "Halfbrick Studios",
+    "genre": "arcade",
+    "orientation": "landscape",
+    "tone": "balanced",
+    "art_style": "flat-vibrant",
+    "hud_pattern": "minimal-corner-counters",
+    "nav_pattern": "single-tap-play-overlay",
+    "button_style": "chunky-rounded-3d-lip",
+    "typography": "bold-display-outlined",
+    "monetization_ui": "rewarded-revive-and-skin-shop",
+    "dominant_colors": [
+      "#7c8685",
+      "#acb18f",
+      "#2f65bb",
+      "#365187"
+    ],
+    "key_takeaway": "Crisp industrial comic HUD; top-left distance/best/coins stack, top-center mission toast popups, tactile yellow/red mission & stash cards.",
+    "screenshots": [],
+    "rating": 4.75,
+    "screens": []
+  },
+  {
+    "slug": "crossy-road",
+    "name": "Crossy Road",
+    "developer": "HIPSTER WHALE",
+    "genre": "arcade",
+    "orientation": "portrait",
+    "tone": "dark",
+    "art_style": "flat-vibrant",
+    "hud_pattern": "minimal-corner-counters",
+    "nav_pattern": "single-tap-play-overlay",
+    "button_style": "chunky-rounded-3d-lip",
+    "typography": "bold-display-outlined",
+    "monetization_ui": "rewarded-revive-and-skin-shop",
+    "dominant_colors": [
+      "#3a6d41",
+      "#71523c",
+      "#334432",
+      "#48a05d"
+    ],
+    "key_takeaway": "Zero-chrome voxel UI; giant outlined white score top-left, floating minimal corner icons, instant tap-anywhere to restart.",
+    "screenshots": [],
+    "rating": 4.67,
+    "screens": []
+  },
+  {
+    "slug": "helix-jump",
+    "name": "Helix Jump",
+    "developer": "Voodoo",
+    "genre": "hyper-casual",
+    "orientation": "portrait",
+    "tone": "balanced",
+    "art_style": "minimal-flat-bold",
+    "hud_pattern": "top-progress-bar-zero-clutter",
+    "nav_pattern": "tap-to-play-live-canvas",
+    "button_style": "flat-pill-high-contrast",
+    "typography": "clean-heavy-sans",
+    "monetization_ui": "inline-upgrade-buttons-and-revive",
+    "dominant_colors": [
+      "#707078",
+      "#464a56",
+      "#a03339",
+      "#5cb7d4"
+    ],
+    "key_takeaway": "Hyper-casual minimalism: top-center level progress bar with current/next level circles, large translucent score, zero unnecessary buttons.",
+    "screenshots": [],
+    "rating": 4.59,
+    "screens": []
+  },
+  {
+    "slug": "hole-io",
+    "name": "Hole.io - Original Hole Game",
+    "developer": "Voodoo",
+    "genre": "hyper-casual",
+    "orientation": "portrait",
+    "tone": "balanced",
+    "art_style": "minimal-flat-bold",
+    "hud_pattern": "top-progress-bar-zero-clutter",
+    "nav_pattern": "tap-to-play-live-canvas",
+    "button_style": "flat-pill-high-contrast",
+    "typography": "clean-heavy-sans",
+    "monetization_ui": "inline-upgrade-buttons-and-revive",
+    "dominant_colors": [
+      "#5a77b9",
+      "#69bbf9",
+      "#5151a9",
+      "#7195ca"
+    ],
+    "key_takeaway": "Compact top-right live leaderboard (top 3 + player highlight), top-center countdown timer, crisp floating '+1' world popups.",
+    "screenshots": [],
+    "rating": 4.59,
+    "screens": []
+  },
+  {
+    "slug": "mob-control",
+    "name": "Mob Control",
+    "developer": "Voodoo",
+    "genre": "hybrid-casual",
+    "orientation": "portrait",
+    "tone": "balanced",
+    "art_style": "stylized-cartoon-glossy",
+    "hud_pattern": "top-xp-bar-stage-and-pause",
+    "nav_pattern": "5-tab-bottom-nav-meta-hub",
+    "button_style": "beveled-3d-lip-glow",
+    "typography": "bold-cartoon-thick-stroke",
+    "monetization_ui": "3-currency-top-bar-battle-pass-offers",
+    "dominant_colors": [
+      "#aaa5a4",
+      "#914f43",
+      "#efb25f",
+      "#a38169"
+    ],
+    "key_takeaway": "Hybrid-casual portrait lobby with live cannon preview, top 3-currency bar, chunky blue/green upgrade cards with instant level progress bars.",
+    "screenshots": [],
+    "rating": 4.55,
+    "screens": []
+  },
+  {
+    "slug": "stack",
+    "name": "Stack",
+    "developer": "Ketchapp",
+    "genre": "hyper-casual",
+    "orientation": "portrait",
+    "tone": "balanced",
+    "art_style": "minimal-flat-bold",
+    "hud_pattern": "top-progress-bar-zero-clutter",
+    "nav_pattern": "tap-to-play-live-canvas",
+    "button_style": "flat-pill-high-contrast",
+    "typography": "clean-heavy-sans",
+    "monetization_ui": "inline-upgrade-buttons-and-revive",
+    "dominant_colors": [
+      "#f3d69a",
+      "#de8f80",
+      "#a04c4e",
+      "#e16e82"
+    ],
+    "key_takeaway": "Peak minimalist typography: single giant light-weight centered score number over pastel gradient canvas; zero clutter.",
+    "screenshots": [],
+    "rating": 4.4,
+    "screens": []
+  },
+  {
+    "slug": "royal-match",
+    "name": "Royal Match",
+    "developer": "Dream Games",
+    "genre": "puzzle",
+    "orientation": "portrait",
+    "tone": "dark",
+    "art_style": "glossy-casual-tactile",
+    "hud_pattern": "top-objective-moves-header-bottom-boosters",
+    "nav_pattern": "map-or-home-meta-with-bottom-tabs",
+    "button_style": "pill-glossy-green-cta",
+    "typography": "rounded-bold-drop-shadow",
+    "monetization_ui": "lives-heart-timer-coin-refill-bundles",
+    "dominant_colors": [
+      "#aa9d75",
+      "#2a1f25",
+      "#766e67",
+      "#402f26"
+    ],
+    "key_takeaway": "Benchmark casual polish: warm wood/gold top bar with target counters + large bold moves count, bottom circular booster row, glossy emerald green PLAY button.",
+    "screenshots": [],
+    "rating": 4.69,
+    "screens": []
+  },
+  {
+    "slug": "candy-crush-saga",
+    "name": "Candy Crush Saga",
+    "developer": "King",
+    "genre": "puzzle",
+    "orientation": "portrait",
+    "tone": "dark",
+    "art_style": "glossy-casual-tactile",
+    "hud_pattern": "top-objective-moves-header-bottom-boosters",
+    "nav_pattern": "map-or-home-meta-with-bottom-tabs",
+    "button_style": "pill-glossy-green-cta",
+    "typography": "rounded-bold-drop-shadow",
+    "monetization_ui": "lives-heart-timer-coin-refill-bundles",
+    "dominant_colors": [
+      "#152747",
+      "#abb548",
+      "#c81589",
+      "#42284e"
+    ],
+    "key_takeaway": "Glossy candy-pill UI; top-center target + moves banner, bottom lollipop/booster tray, winding saga map with bright level nodes.",
+    "screenshots": [],
+    "rating": 4.7,
+    "screens": []
+  },
+  {
+    "slug": "homescapes",
+    "name": "Homescapes: Cafe Makeover",
+    "developer": "Playrix",
+    "genre": "puzzle",
+    "orientation": "portrait",
+    "tone": "balanced",
+    "art_style": "glossy-casual-tactile",
+    "hud_pattern": "top-objective-moves-header-bottom-boosters",
+    "nav_pattern": "map-or-home-meta-with-bottom-tabs",
+    "button_style": "pill-glossy-green-cta",
+    "typography": "rounded-bold-drop-shadow",
+    "monetization_ui": "lives-heart-timer-coin-refill-bundles",
+    "dominant_colors": [
+      "#6b6690",
+      "#8383a5",
+      "#9e249b",
+      "#989aac"
+    ],
+    "key_takeaway": "Clean white/cream rounded cards with soft shadows, clear star-task checklist modal, portrait match-3 HUD with top objectives & bottom boosters.",
+    "screenshots": [],
+    "rating": 4.65,
+    "screens": []
+  },
+  {
+    "slug": "gardenscapes",
+    "name": "Gardenscapes",
+    "developer": "Playrix",
+    "genre": "puzzle",
+    "orientation": "portrait",
+    "tone": "balanced",
+    "art_style": "glossy-casual-tactile",
+    "hud_pattern": "top-objective-moves-header-bottom-boosters",
+    "nav_pattern": "map-or-home-meta-with-bottom-tabs",
+    "button_style": "pill-glossy-green-cta",
+    "typography": "rounded-bold-drop-shadow",
+    "monetization_ui": "lives-heart-timer-coin-refill-bundles",
+    "dominant_colors": [
+      "#4c632a",
+      "#c93e31",
+      "#faca71",
+      "#969a41"
+    ],
+    "key_takeaway": "Nature-themed warm bevel panels, clear task-list tablet modal, glossy green primary CTAs with bottom-lip depth.",
+    "screenshots": [],
+    "rating": 4.69,
+    "screens": []
+  },
+  {
+    "slug": "toon-blast",
+    "name": "Toon Blast",
+    "developer": "Peak Games",
+    "genre": "puzzle",
+    "orientation": "portrait",
+    "tone": "balanced",
+    "art_style": "glossy-casual-tactile",
+    "hud_pattern": "top-objective-moves-header-bottom-boosters",
+    "nav_pattern": "map-or-home-meta-with-bottom-tabs",
+    "button_style": "pill-glossy-green-cta",
+    "typography": "rounded-bold-drop-shadow",
+    "monetization_ui": "lives-heart-timer-coin-refill-bundles",
+    "dominant_colors": [
+      "#dc3e77",
+      "#57b848",
+      "#d8b047",
+      "#e5ce79"
+    ],
+    "key_takeaway": "Super-bold cartoon bevels, oversized clear goal icons with checkmarks, vibrant blue/green/orange contrast hierarchy.",
+    "screenshots": [],
+    "rating": 4.72,
+    "screens": []
+  },
+  {
+    "slug": "merge-mansion",
+    "name": "Merge Mansion: Mystery Story",
+    "developer": "Metacore Games Oy",
+    "genre": "puzzle",
+    "orientation": "portrait",
+    "tone": "light",
+    "art_style": "glossy-casual-tactile",
+    "hud_pattern": "top-objective-moves-header-bottom-boosters",
+    "nav_pattern": "map-or-home-meta-with-bottom-tabs",
+    "button_style": "pill-glossy-green-cta",
+    "typography": "rounded-bold-drop-shadow",
+    "monetization_ui": "lives-heart-timer-coin-refill-bundles",
+    "dominant_colors": [
+      "#b48275",
+      "#d7af94",
+      "#7e504b",
+      "#f1cdb0"
+    ],
+    "key_takeaway": "Portrait merge board with top customer-order bubbles showing exact target items + green 'Complete' tick button, bottom storage & info bar.",
+    "screenshots": [],
+    "rating": 4.56,
+    "screens": []
+  },
+  {
+    "slug": "travel-town",
+    "name": "Travel Town - Merge Adventure",
+    "developer": "Moon Active",
+    "genre": "puzzle",
+    "orientation": "portrait",
+    "tone": "light",
+    "art_style": "glossy-casual-tactile",
+    "hud_pattern": "top-objective-moves-header-bottom-boosters",
+    "nav_pattern": "map-or-home-meta-with-bottom-tabs",
+    "button_style": "pill-glossy-green-cta",
+    "typography": "rounded-bold-drop-shadow",
+    "monetization_ui": "lives-heart-timer-coin-refill-bundles",
+    "dominant_colors": [
+      "#e3a967",
+      "#6bc5e1",
+      "#be9e6f",
+      "#e4d5b2"
+    ],
+    "key_takeaway": "Bright cream/teal merge HUD; horizontal scrollable order strip above grid, crisp item info strip at bottom with quick sell/bubble actions.",
+    "screenshots": [],
+    "rating": 4.81,
+    "screens": []
+  },
+  {
+    "slug": "block-blast",
+    "name": "Block Blast！",
+    "developer": "Hungry Studio",
+    "genre": "puzzle",
+    "orientation": "portrait",
+    "tone": "balanced",
+    "art_style": "glossy-casual-tactile",
+    "hud_pattern": "top-objective-moves-header-bottom-boosters",
+    "nav_pattern": "map-or-home-meta-with-bottom-tabs",
+    "button_style": "pill-glossy-green-cta",
+    "typography": "rounded-bold-drop-shadow",
+    "monetization_ui": "lives-heart-timer-coin-refill-bundles",
+    "dominant_colors": [
+      "#4f6ac1",
+      "#2d3b77",
+      "#5456a7",
+      "#9ab85f"
+    ],
+    "key_takeaway": "Deep indigo board background for max block saturation; top-center large white score + crown high-score, zero distracting chrome.",
+    "screenshots": [],
+    "rating": 4.87,
+    "screens": []
+  },
+  {
+    "slug": "2048",
+    "name": "2048",
+    "developer": "Ketchapp",
+    "genre": "puzzle",
+    "orientation": "portrait",
+    "tone": "light",
+    "art_style": "glossy-casual-tactile",
+    "hud_pattern": "top-objective-moves-header-bottom-boosters",
+    "nav_pattern": "map-or-home-meta-with-bottom-tabs",
+    "button_style": "pill-glossy-green-cta",
+    "typography": "rounded-bold-drop-shadow",
+    "monetization_ui": "lives-heart-timer-coin-refill-bundles",
+    "dominant_colors": [
+      "#fbf8ef",
+      "#d39e7f",
+      "#dac48a",
+      "#f0e6d0"
+    ],
+    "key_takeaway": "Classic warm-beige minimalist grid; color-coded tile ramp from cream to gold, compact SCORE / BEST rounded boxes top-right.",
+    "screenshots": [],
+    "rating": 4.41,
+    "screens": []
+  },
+  {
+    "slug": "monument-valley",
+    "name": "Monument Valley",
+    "developer": "ustwo games",
+    "genre": "puzzle",
+    "orientation": "portrait",
+    "tone": "dark",
+    "art_style": "glossy-casual-tactile",
+    "hud_pattern": "top-objective-moves-header-bottom-boosters",
+    "nav_pattern": "map-or-home-meta-with-bottom-tabs",
+    "button_style": "pill-glossy-green-cta",
+    "typography": "rounded-bold-drop-shadow",
+    "monetization_ui": "lives-heart-timer-coin-refill-bundles",
+    "dominant_colors": [
+      "#181918",
+      "#060807",
+      "#3a3b3a",
+      "#050606"
+    ],
+    "key_takeaway": "Zero-HUD artistic minimalism: tiny subtle corner pause icon, serif chapter titles, generous breathing room and serene typography.",
+    "screenshots": [
+      "screenshots/monument-valley/menu__about-menu.jpg",
+      "screenshots/monument-valley/hud__in-game.jpg",
+      "screenshots/monument-valley/modal__dialogue.jpg",
+      "screenshots/monument-valley/menu__camera-menu.jpg",
+      "screenshots/monument-valley/menu__exit-game-menu.jpg",
+      "screenshots/monument-valley/menu__extras-menu.jpg"
+    ],
+    "rating": 4.77,
+    "screens": [
+      {
+        "type": "menu",
+        "label": "about menu",
+        "path": "screenshots/monument-valley/menu__about-menu.jpg",
+        "orientation": "portrait",
+        "width": 319,
+        "height": 540
+      },
+      {
+        "type": "hud",
+        "label": "in game",
+        "path": "screenshots/monument-valley/hud__in-game.jpg",
+        "orientation": "portrait",
+        "width": 319,
+        "height": 540
+      },
+      {
+        "type": "modal",
+        "label": "dialogue",
+        "path": "screenshots/monument-valley/modal__dialogue.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "menu",
+        "label": "camera menu",
+        "path": "screenshots/monument-valley/menu__camera-menu.jpg",
+        "orientation": "portrait",
+        "width": 320,
+        "height": 540
+      },
+      {
+        "type": "menu",
+        "label": "exit game menu",
+        "path": "screenshots/monument-valley/menu__exit-game-menu.jpg",
+        "orientation": "portrait",
+        "width": 320,
+        "height": 540
+      },
+      {
+        "type": "menu",
+        "label": "extras menu",
+        "path": "screenshots/monument-valley/menu__extras-menu.jpg",
+        "orientation": "portrait",
+        "width": 320,
+        "height": 540
+      }
+    ]
+  },
+  {
+    "slug": "cut-the-rope",
+    "name": "Cut the Rope: Physics Puzzle",
+    "developer": "ZeptoLab UK Limited",
+    "genre": "puzzle",
+    "orientation": "portrait",
+    "tone": "balanced",
+    "art_style": "glossy-casual-tactile",
+    "hud_pattern": "top-objective-moves-header-bottom-boosters",
+    "nav_pattern": "map-or-home-meta-with-bottom-tabs",
+    "button_style": "pill-glossy-green-cta",
+    "typography": "rounded-bold-drop-shadow",
+    "monetization_ui": "lives-heart-timer-coin-refill-bundles",
+    "dominant_colors": [
+      "#b97c46",
+      "#d49e52",
+      "#e7ba63",
+      "#b82f20"
+    ],
+    "key_takeaway": "Playful cardboard/rope theme; top-left 3 star slots filling in real time, top-right restart & pause icons out of swipe path.",
+    "screenshots": [],
+    "rating": 4.75,
+    "screens": []
+  },
+  {
+    "slug": "two-dots",
+    "name": "Two Dots - Connect the Colors",
+    "developer": "Playdots, Inc.",
+    "genre": "puzzle",
+    "orientation": "portrait",
+    "tone": "light",
+    "art_style": "glossy-casual-tactile",
+    "hud_pattern": "top-objective-moves-header-bottom-boosters",
+    "nav_pattern": "map-or-home-meta-with-bottom-tabs",
+    "button_style": "pill-glossy-green-cta",
+    "typography": "rounded-bold-drop-shadow",
+    "monetization_ui": "lives-heart-timer-coin-refill-bundles",
+    "dominant_colors": [
+      "#ffffff",
+      "#4996d1",
+      "#98d1b7",
+      "#e8f7ee"
+    ],
+    "key_takeaway": "Flat editorial illustration aesthetic; crisp thin progress bars, clean geometric sans typography, pastel palettes with clear accent targets.",
+    "screenshots": [],
+    "rating": 4.51,
+    "screens": []
+  },
+  {
+    "slug": "monopoly-go",
+    "name": "MONOPOLY GO!",
+    "developer": "Scopely, Inc.",
+    "genre": "casual-social",
+    "orientation": "portrait",
+    "tone": "balanced",
+    "art_style": "bright-casual-board",
+    "hud_pattern": "event-progress-bars-top-action-button-bottom",
+    "nav_pattern": "hub-with-peripheral-liveops-icons",
+    "button_style": "oversized-center-action-cta",
+    "typography": "heavy-display-outlined",
+    "monetization_ui": "timed-popups-album-events-currency-packs",
+    "dominant_colors": [
+      "#1c2d21",
+      "#7d7957",
+      "#5b4b35",
+      "#bfbf94"
+    ],
+    "key_takeaway": "Dopamine-optimized portrait hub: giant red/green bottom-center ROLL button with multiplier pill, top stacked event milestone bars, peripheral timed-event icons.",
+    "screenshots": [],
+    "rating": 4.8,
+    "screens": []
+  },
+  {
+    "slug": "coin-master",
+    "name": "Coin Master",
+    "developer": "Moon Active",
+    "genre": "casual-social",
+    "orientation": "portrait",
+    "tone": "light",
+    "art_style": "bright-casual-board",
+    "hud_pattern": "event-progress-bars-top-action-button-bottom",
+    "nav_pattern": "hub-with-peripheral-liveops-icons",
+    "button_style": "oversized-center-action-cta",
+    "typography": "heavy-display-outlined",
+    "monetization_ui": "timed-popups-album-events-currency-packs",
+    "dominant_colors": [
+      "#6fc4e8",
+      "#94573e",
+      "#b3c7b4",
+      "#d1e4d2"
+    ],
+    "key_takeaway": "Massive bottom-center SPIN button, top spin-energy bar + coin total, bold red-badge notification dots driving village upgrades.",
+    "screenshots": [],
+    "rating": 4.79,
+    "screens": []
+  },
+  {
+    "slug": "among-us",
+    "name": "Among Us!",
+    "developer": "InnerSloth LLC",
+    "genre": "casual-social",
+    "orientation": "landscape",
+    "tone": "dark",
+    "art_style": "bright-casual-board",
+    "hud_pattern": "event-progress-bars-top-action-button-bottom",
+    "nav_pattern": "hub-with-peripheral-liveops-icons",
+    "button_style": "oversized-center-action-cta",
+    "typography": "heavy-display-outlined",
+    "monetization_ui": "timed-popups-album-events-currency-packs",
+    "dominant_colors": [
+      "#000000",
+      "#120b0d",
+      "#43514f",
+      "#040001"
+    ],
+    "key_takeaway": "Clean high-contrast dark translucent HUD; top-left collapsible task list, bottom-right context-sensitive giant USE/REPORT/KILL buttons.",
+    "screenshots": [],
+    "rating": 4.06,
+    "screens": []
+  },
+  {
+    "slug": "stumble-guys",
+    "name": "Stumble Guys",
+    "developer": "Scopely, Inc.",
+    "genre": "casual-social",
+    "orientation": "landscape",
+    "tone": "balanced",
+    "art_style": "bright-casual-board",
+    "hud_pattern": "event-progress-bars-top-action-button-bottom",
+    "nav_pattern": "hub-with-peripheral-liveops-icons",
+    "button_style": "oversized-center-action-cta",
+    "typography": "heavy-display-outlined",
+    "monetization_ui": "timed-popups-album-events-currency-packs",
+    "dominant_colors": [
+      "#5db9c8",
+      "#4e2948",
+      "#896f6f",
+      "#cfa273"
+    ],
+    "key_takeaway": "Bright chunky party-game UI; top-left qualified counter (e.g. 8/16), bottom-left joystick, bottom-right large Jump/Emote buttons.",
+    "screenshots": [],
+    "rating": 4.45,
+    "screens": []
+  },
+  {
+    "slug": "ludo-king",
+    "name": "Ludo King",
+    "developer": "GAMETION GLOBAL TECHNOLOGIES PTE LIMITED",
+    "genre": "casual-social",
+    "orientation": "portrait",
+    "tone": "balanced",
+    "art_style": "bright-casual-board",
+    "hud_pattern": "event-progress-bars-top-action-button-bottom",
+    "nav_pattern": "hub-with-peripheral-liveops-icons",
+    "button_style": "oversized-center-action-cta",
+    "typography": "heavy-display-outlined",
+    "monetization_ui": "timed-popups-album-events-currency-packs",
+    "dominant_colors": [
+      "#1d437b",
+      "#5a8e87",
+      "#67495a",
+      "#faefc1"
+    ],
+    "key_takeaway": "Classic high-contrast 4-color quadrants, corner player avatars with animated turn highlight and dice tray.",
+    "screenshots": [],
+    "rating": 3.73,
+    "screens": []
+  },
+  {
+    "slug": "plato",
+    "name": "Plato: Fun Multiplayer Games",
+    "developer": "Plato Team Inc",
+    "genre": "casual-social",
+    "orientation": "portrait",
+    "tone": "balanced",
+    "art_style": "bright-casual-board",
+    "hud_pattern": "event-progress-bars-top-action-button-bottom",
+    "nav_pattern": "hub-with-peripheral-liveops-icons",
+    "button_style": "oversized-center-action-cta",
+    "typography": "heavy-display-outlined",
+    "monetization_ui": "timed-popups-album-events-currency-packs",
+    "dominant_colors": [
+      "#86b9ed",
+      "#757c76",
+      "#432c2f",
+      "#c8def1"
+    ],
+    "key_takeaway": "Chat-first social app UI: clean dark/light card feed, bottom 4-tab bar, instant game-invite cards inside chat threads.",
+    "screenshots": [],
+    "rating": 4.75,
+    "screens": []
+  },
+  {
+    "slug": "uno",
+    "name": "UNO!™",
+    "developer": "Mattel Game Studios HK Limited",
+    "genre": "casual-social",
+    "orientation": "landscape",
+    "tone": "balanced",
+    "art_style": "bright-casual-board",
+    "hud_pattern": "event-progress-bars-top-action-button-bottom",
+    "nav_pattern": "hub-with-peripheral-liveops-icons",
+    "button_style": "oversized-center-action-cta",
+    "typography": "heavy-display-outlined",
+    "monetization_ui": "timed-popups-album-events-currency-packs",
+    "dominant_colors": [
+      "#ccb55f",
+      "#821318",
+      "#a6111a",
+      "#a44e45"
+    ],
+    "key_takeaway": "Vibrant red/gold casino-casual UI; fan-shaped bottom card hand, big pulsing UNO callout button right, clear turn direction arrows.",
+    "screenshots": [],
+    "rating": 4.69,
+    "screens": []
+  },
+  {
+    "slug": "8-ball-pool",
+    "name": "8 Ball Pool™",
+    "developer": "Miniclip.com",
+    "genre": "casual-social",
+    "orientation": "landscape",
+    "tone": "dark",
+    "art_style": "bright-casual-board",
+    "hud_pattern": "event-progress-bars-top-action-button-bottom",
+    "nav_pattern": "hub-with-peripheral-liveops-icons",
+    "button_style": "oversized-center-action-cta",
+    "typography": "heavy-display-outlined",
+    "monetization_ui": "timed-popups-album-events-currency-packs",
+    "dominant_colors": [
+      "#57a2b9",
+      "#1c263a",
+      "#151c2d",
+      "#3c667d"
+    ],
+    "key_takeaway": "Precision sports HUD: top-center player vs player ball-type tracker + turn timer bar, left-edge vertical power-slider cue gauge.",
+    "screenshots": [],
+    "rating": 4.75,
+    "screens": []
+  },
+  {
+    "slug": "brawl-stars",
+    "name": "Brawl Stars",
+    "developer": "Supercell",
+    "genre": "action-shooter",
+    "orientation": "landscape",
+    "tone": "balanced",
+    "art_style": "high-contrast-tactical-or-stylized",
+    "hud_pattern": "dual-thumb-virtual-stick-and-ability-arc",
+    "nav_pattern": "3d-character-lobby-right-cta-play",
+    "button_style": "skewed-or-translucent-tactical",
+    "typography": "condensed-bold-uppercase",
+    "monetization_ui": "battle-pass-skin-store-crate-banners",
+    "dominant_colors": [
+      "#d78f54",
+      "#473c4b",
+      "#c5643c",
+      "#ffbe6c"
+    ],
+    "key_takeaway": "Supercell gold standard: bold slanted cartoon panels, bright yellow PLAY CTA bottom-right, dual-thumb move/aim/super sticks, clear overhead HP+ammo bars.",
+    "screenshots": [
+      "screenshots/brawl-stars/menu__lobby.jpg",
+      "screenshots/brawl-stars/shop__brawl-pass.jpg",
+      "screenshots/brawl-stars/hud__battle.jpg",
+      "screenshots/brawl-stars/modal__choose-event.jpg",
+      "screenshots/brawl-stars/settings__settings.jpg",
+      "screenshots/brawl-stars/menu__main-menu.jpg"
+    ],
+    "rating": 4.72,
+    "screens": [
+      {
+        "type": "menu",
+        "label": "lobby",
+        "path": "screenshots/brawl-stars/menu__lobby.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "shop",
+        "label": "brawl pass",
+        "path": "screenshots/brawl-stars/shop__brawl-pass.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "hud",
+        "label": "battle",
+        "path": "screenshots/brawl-stars/hud__battle.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "modal",
+        "label": "choose event",
+        "path": "screenshots/brawl-stars/modal__choose-event.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "settings",
+        "label": "settings",
+        "path": "screenshots/brawl-stars/settings__settings.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "menu",
+        "label": "main menu",
+        "path": "screenshots/brawl-stars/menu__main-menu.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      }
+    ]
+  },
+  {
+    "slug": "pubg-mobile",
+    "name": "PUBG MOBILE",
+    "developer": "Tencent Mobile International Limited",
+    "genre": "action-shooter",
+    "orientation": "landscape",
+    "tone": "balanced",
+    "art_style": "high-contrast-tactical-or-stylized",
+    "hud_pattern": "dual-thumb-virtual-stick-and-ability-arc",
+    "nav_pattern": "3d-character-lobby-right-cta-play",
+    "button_style": "skewed-or-translucent-tactical",
+    "typography": "condensed-bold-uppercase",
+    "monetization_ui": "battle-pass-skin-store-crate-banners",
+    "dominant_colors": [
+      "#2b3e67",
+      "#52658c",
+      "#8392af",
+      "#acb5c8"
+    ],
+    "key_takeaway": "Customizable high-density tactical HUD: translucent dark buttons, top compass, top-right minimap, bottom-center weapon slots, ergonomic dual-thumb fire/aim.",
+    "screenshots": [],
+    "rating": 4.32,
+    "screens": []
+  },
+  {
+    "slug": "cod-mobile",
+    "name": "Call of Duty®: Mobile",
+    "developer": "Activision Publishing, Inc.",
+    "genre": "action-shooter",
+    "orientation": "landscape",
+    "tone": "balanced",
+    "art_style": "high-contrast-tactical-or-stylized",
+    "hud_pattern": "dual-thumb-virtual-stick-and-ability-arc",
+    "nav_pattern": "3d-character-lobby-right-cta-play",
+    "button_style": "skewed-or-translucent-tactical",
+    "typography": "condensed-bold-uppercase",
+    "monetization_ui": "battle-pass-skin-store-crate-banners",
+    "dominant_colors": [
+      "#726355",
+      "#38352e",
+      "#9a907f",
+      "#bab7b1"
+    ],
+    "key_takeaway": "Sharp military sci-fi HUD with yellow/white accents, customizable layout opacity/scale, killfeed top-left, scorestreak icons bottom-right.",
+    "screenshots": [
+      "screenshots/call-of-duty-mobile/menu__lobby.jpg",
+      "screenshots/call-of-duty-mobile/shop__battle-pass.jpg",
+      "screenshots/call-of-duty-mobile/hud__in-game.jpg",
+      "screenshots/call-of-duty-mobile/upgrade__inventory.jpg",
+      "screenshots/call-of-duty-mobile/modal__daily-missions.jpg",
+      "screenshots/call-of-duty-mobile/settings__chat.jpg"
+    ],
+    "rating": 4.67,
+    "screens": [
+      {
+        "type": "menu",
+        "label": "lobby",
+        "path": "screenshots/call-of-duty-mobile/menu__lobby.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "shop",
+        "label": "battle pass",
+        "path": "screenshots/call-of-duty-mobile/shop__battle-pass.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "hud",
+        "label": "in game",
+        "path": "screenshots/call-of-duty-mobile/hud__in-game.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "upgrade",
+        "label": "inventory",
+        "path": "screenshots/call-of-duty-mobile/upgrade__inventory.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "modal",
+        "label": "daily missions",
+        "path": "screenshots/call-of-duty-mobile/modal__daily-missions.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "settings",
+        "label": "chat",
+        "path": "screenshots/call-of-duty-mobile/settings__chat.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      }
+    ]
+  },
+  {
+    "slug": "free-fire",
+    "name": "Free Fire: Winterlands",
+    "developer": "GARENA INTERNATIONAL I PRIVATE LIMITED",
+    "genre": "action-shooter",
+    "orientation": "landscape",
+    "tone": "balanced",
+    "art_style": "high-contrast-tactical-or-stylized",
+    "hud_pattern": "dual-thumb-virtual-stick-and-ability-arc",
+    "nav_pattern": "3d-character-lobby-right-cta-play",
+    "button_style": "skewed-or-translucent-tactical",
+    "typography": "condensed-bold-uppercase",
+    "monetization_ui": "battle-pass-skin-store-crate-banners",
+    "dominant_colors": [
+      "#6f83c0",
+      "#94a5d3",
+      "#334178",
+      "#bcc2e1"
+    ],
+    "key_takeaway": "High-contrast accessible shooter HUD optimized for small screens: oversized translucent fire/jump/crouch buttons, clean top-left minimap.",
+    "screenshots": [],
+    "rating": 4.01,
+    "screens": []
+  },
+  {
+    "slug": "squad-busters",
+    "name": "Brawl Stars",
+    "developer": "Supercell",
+    "genre": "action-shooter",
+    "orientation": "landscape",
+    "tone": "balanced",
+    "art_style": "high-contrast-tactical-or-stylized",
+    "hud_pattern": "dual-thumb-virtual-stick-and-ability-arc",
+    "nav_pattern": "3d-character-lobby-right-cta-play",
+    "button_style": "skewed-or-translucent-tactical",
+    "typography": "condensed-bold-uppercase",
+    "monetization_ui": "battle-pass-skin-store-crate-banners",
+    "dominant_colors": [
+      "#7329e2",
+      "#271e6f",
+      "#7b5680",
+      "#b1cbd3"
+    ],
+    "key_takeaway": "Chunky juicy Supercell UI: big bright character cards, clear gem counter top-center, turbo boost button bottom-right, readable chest-pick 3-card popup.",
+    "screenshots": [],
+    "rating": 4.72,
+    "screens": []
+  },
+  {
+    "slug": "standoff-2",
+    "name": "Standoff 2",
+    "developer": "AXLEBOLT LTD",
+    "genre": "action-shooter",
+    "orientation": "landscape",
+    "tone": "balanced",
+    "art_style": "high-contrast-tactical-or-stylized",
+    "hud_pattern": "dual-thumb-virtual-stick-and-ability-arc",
+    "nav_pattern": "3d-character-lobby-right-cta-play",
+    "button_style": "skewed-or-translucent-tactical",
+    "typography": "condensed-bold-uppercase",
+    "monetization_ui": "battle-pass-skin-store-crate-banners",
+    "dominant_colors": [
+      "#785f6f",
+      "#b09687",
+      "#46294a",
+      "#d7dada"
+    ],
+    "key_takeaway": "Clean minimalist tactical FPS HUD: sharp monochrome icons, top-center round timer & score, bottom-right weapon/ammo strip.",
+    "screenshots": [],
+    "rating": 4.44,
+    "screens": []
+  },
+  {
+    "slug": "dead-cells",
+    "name": "Dead Cells",
+    "developer": "Playdigious",
+    "genre": "action-shooter",
+    "orientation": "landscape",
+    "tone": "balanced",
+    "art_style": "high-contrast-tactical-or-stylized",
+    "hud_pattern": "dual-thumb-virtual-stick-and-ability-arc",
+    "nav_pattern": "3d-character-lobby-right-cta-play",
+    "button_style": "skewed-or-translucent-tactical",
+    "typography": "condensed-bold-uppercase",
+    "monetization_ui": "battle-pass-skin-store-crate-banners",
+    "dominant_colors": [
+      "#b0b8c1",
+      "#0c0f13",
+      "#7c7393",
+      "#2a2b43"
+    ],
+    "key_takeaway": "Dark atmospheric pixel-art HUD: crisp bottom-left HP bar + gold/cells, bottom-right arc of attack/roll/skill circular buttons with cooldown radial wipes.",
+    "screenshots": [],
+    "rating": 4.8,
+    "screens": []
+  },
+  {
+    "slug": "soul-knight",
+    "name": "Soul Knight Prequel",
+    "developer": "ChillyRoom",
+    "genre": "action-shooter",
+    "orientation": "landscape",
+    "tone": "balanced",
+    "art_style": "high-contrast-tactical-or-stylized",
+    "hud_pattern": "dual-thumb-virtual-stick-and-ability-arc",
+    "nav_pattern": "3d-character-lobby-right-cta-play",
+    "button_style": "skewed-or-translucent-tactical",
+    "typography": "condensed-bold-uppercase",
+    "monetization_ui": "battle-pass-skin-store-crate-banners",
+    "dominant_colors": [
+      "#1d453b",
+      "#91a26e",
+      "#706545",
+      "#9ad9d0"
+    ],
+    "key_takeaway": "Pixel-clean roguelike HUD: top-left HP/Armor/Energy bars, top-right minimap, bottom-right attack + skill + weapon-switch cluster.",
+    "screenshots": [],
+    "rating": 4.69,
+    "screens": []
+  },
+  {
+    "slug": "shadow-fight-4",
+    "name": "Shadow Fight 4: Arena",
+    "developer": "Nekki Limited",
+    "genre": "action-shooter",
+    "orientation": "landscape",
+    "tone": "balanced",
+    "art_style": "high-contrast-tactical-or-stylized",
+    "hud_pattern": "dual-thumb-virtual-stick-and-ability-arc",
+    "nav_pattern": "3d-character-lobby-right-cta-play",
+    "button_style": "skewed-or-translucent-tactical",
+    "typography": "condensed-bold-uppercase",
+    "monetization_ui": "battle-pass-skin-store-crate-banners",
+    "dominant_colors": [
+      "#595360",
+      "#34303d",
+      "#968d96",
+      "#e2daec"
+    ],
+    "key_takeaway": "Sleek dark martial-arts HUD: top fighting-game dual HP + shadow energy bars, clean bottom-left directional pad & bottom-right strike/kick/shadow buttons.",
+    "screenshots": [],
+    "rating": 4.77,
+    "screens": []
+  },
+  {
+    "slug": "mech-arena",
+    "name": "Mech Arena - Shooting Game",
+    "developer": "Plarium Global Ltd",
+    "genre": "action-shooter",
+    "orientation": "landscape",
+    "tone": "dark",
+    "art_style": "high-contrast-tactical-or-stylized",
+    "hud_pattern": "dual-thumb-virtual-stick-and-ability-arc",
+    "nav_pattern": "3d-character-lobby-right-cta-play",
+    "button_style": "skewed-or-translucent-tactical",
+    "typography": "condensed-bold-uppercase",
+    "monetization_ui": "battle-pass-skin-store-crate-banners",
+    "dominant_colors": [
+      "#31395d",
+      "#0c1b31",
+      "#5f6e93",
+      "#70b1d5"
+    ],
+    "key_takeaway": "Sci-fi slanted HUD with cyan/orange contrast: twin weapon cooldown buttons left/right of fire thumb, top capture-point status strip.",
+    "screenshots": [],
+    "rating": 4.85,
+    "screens": []
+  },
+  {
+    "slug": "clash-royale",
+    "name": "Clash Royale",
+    "developer": "Supercell",
+    "genre": "strategy-td",
+    "orientation": "portrait",
+    "tone": "balanced",
+    "art_style": "stylized-cartoon-beveled",
+    "hud_pattern": "top-wave-lives-gold-and-unit-deck-bar",
+    "nav_pattern": "base-or-map-hub-with-bottom-tabs",
+    "button_style": "chunky-wood-stone-or-gold-bevel",
+    "typography": "chunky-display-heavy-outline",
+    "monetization_ui": "chest-timers-card-shop-pass-offers",
+    "dominant_colors": [
+      "#164971",
+      "#575574",
+      "#cfb363",
+      "#5b728a"
+    ],
+    "key_takeaway": "Masterclass portrait strategy UI: bottom 4-card hand + next-card preview + glowing purple 10-pip elixir bar; diegetic red/blue level+HP bars in arena.",
+    "screenshots": [
+      "screenshots/clash-royale/menu__main-menu.jpg",
+      "screenshots/clash-royale/shop__daily-deals.jpg",
+      "screenshots/clash-royale/hud__battle-deck.jpg",
+      "screenshots/clash-royale/modal__chest-reward.jpg",
+      "screenshots/clash-royale/settings__clan.jpg",
+      "screenshots/clash-royale/menu__menu.jpg"
+    ],
+    "rating": 4.59,
+    "screens": [
+      {
+        "type": "menu",
+        "label": "main menu",
+        "path": "screenshots/clash-royale/menu__main-menu.jpg",
+        "orientation": "portrait",
+        "width": 304,
+        "height": 540
+      },
+      {
+        "type": "shop",
+        "label": "daily deals",
+        "path": "screenshots/clash-royale/shop__daily-deals.jpg",
+        "orientation": "portrait",
+        "width": 305,
+        "height": 540
+      },
+      {
+        "type": "hud",
+        "label": "battle deck",
+        "path": "screenshots/clash-royale/hud__battle-deck.jpg",
+        "orientation": "portrait",
+        "width": 304,
+        "height": 540
+      },
+      {
+        "type": "modal",
+        "label": "chest reward",
+        "path": "screenshots/clash-royale/modal__chest-reward.jpg",
+        "orientation": "portrait",
+        "width": 304,
+        "height": 540
+      },
+      {
+        "type": "settings",
+        "label": "clan",
+        "path": "screenshots/clash-royale/settings__clan.jpg",
+        "orientation": "portrait",
+        "width": 304,
+        "height": 540
+      },
+      {
+        "type": "menu",
+        "label": "menu",
+        "path": "screenshots/clash-royale/menu__menu.jpg",
+        "orientation": "portrait",
+        "width": 304,
+        "height": 540
+      }
+    ]
+  },
+  {
+    "slug": "clash-of-clans",
+    "name": "Clash of Clans",
+    "developer": "Supercell",
+    "genre": "strategy-td",
+    "orientation": "landscape",
+    "tone": "balanced",
+    "art_style": "stylized-cartoon-beveled",
+    "hud_pattern": "top-wave-lives-gold-and-unit-deck-bar",
+    "nav_pattern": "base-or-map-hub-with-bottom-tabs",
+    "button_style": "chunky-wood-stone-or-gold-bevel",
+    "typography": "chunky-display-heavy-outline",
+    "monetization_ui": "chest-timers-card-shop-pass-offers",
+    "dominant_colors": [
+      "#64847a",
+      "#6cb9b0",
+      "#262b29",
+      "#dfe5db"
+    ],
+    "key_takeaway": "Iconic beveled village UI: top-right stacked resource bars (Gold/Elixir/Dark/Gems), bottom-left chunky ATTACK! button, bottom-right SHOP button.",
+    "screenshots": [
+      "screenshots/clash-of-clans/shop__gems.jpg",
+      "screenshots/clash-of-clans/hud__battle.jpg",
+      "screenshots/clash-of-clans/upgrade__builders.jpg",
+      "screenshots/clash-of-clans/modal__events.jpg",
+      "screenshots/clash-of-clans/settings__army-2.jpg",
+      "screenshots/clash-of-clans/shop__special-offers.jpg"
+    ],
+    "rating": 4.75,
+    "screens": [
+      {
+        "type": "shop",
+        "label": "gems",
+        "path": "screenshots/clash-of-clans/shop__gems.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "hud",
+        "label": "battle",
+        "path": "screenshots/clash-of-clans/hud__battle.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "upgrade",
+        "label": "builders",
+        "path": "screenshots/clash-of-clans/upgrade__builders.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "modal",
+        "label": "events",
+        "path": "screenshots/clash-of-clans/modal__events.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "settings",
+        "label": "army 2",
+        "path": "screenshots/clash-of-clans/settings__army-2.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "shop",
+        "label": "special offers",
+        "path": "screenshots/clash-of-clans/shop__special-offers.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      }
+    ]
+  },
+  {
+    "slug": "mobile-legends",
+    "name": "Mobile Legends: Bang Bang.US",
+    "developer": "Skystone Games Pte. Ltd.",
+    "genre": "moba",
+    "orientation": "landscape",
+    "tone": "balanced",
+    "art_style": "ornate-fantasy-high-contrast",
+    "hud_pattern": "dual-thumb-skill-arc-top-minimap-scoreboard",
+    "nav_pattern": "hero-showcase-lobby-bottom-right-play",
+    "button_style": "gold-trimmed-beveled-action",
+    "typography": "sharp-condensed-sans-tabular",
+    "monetization_ui": "hero-skin-shop-pass-event-hub",
+    "dominant_colors": [
+      "#35c5f0",
+      "#c5d4c7",
+      "#bc936d",
+      "#60554d"
+    ],
+    "key_takeaway": "Refined mobile MOBA HUD: top-left minimap + quick-buy item popups, bottom-right radial arc of 3 skills + basic attack + cancel-cast zone.",
+    "screenshots": [],
+    "rating": 3.86,
+    "screens": []
+  },
+  {
+    "slug": "wild-rift",
+    "name": "League of Legends: Wild Rift",
+    "developer": "Riot Games",
+    "genre": "moba",
+    "orientation": "landscape",
+    "tone": "balanced",
+    "art_style": "ornate-fantasy-high-contrast",
+    "hud_pattern": "dual-thumb-skill-arc-top-minimap-scoreboard",
+    "nav_pattern": "hero-showcase-lobby-bottom-right-play",
+    "button_style": "gold-trimmed-beveled-action",
+    "typography": "sharp-condensed-sans-tabular",
+    "monetization_ui": "hero-skin-shop-pass-event-hub",
+    "dominant_colors": [
+      "#605b56",
+      "#88847a",
+      "#373535",
+      "#99acab"
+    ],
+    "key_takeaway": "Ultra-polished Riot MOBA UI: clean dark-gold framing, crisp ability cooldown numbers, ping wheel, smart portrait-lock targeting.",
+    "screenshots": [
+      "screenshots/league-of-legends-wild-rift/menu__main-menu.jpg",
+      "screenshots/league-of-legends-wild-rift/hud__game-summary.jpg",
+      "screenshots/league-of-legends-wild-rift/upgrade__choose-your-loadout.jpg",
+      "screenshots/league-of-legends-wild-rift/modal__academy-missions.jpg",
+      "screenshots/league-of-legends-wild-rift/settings__champion-leaderboard.jpg",
+      "screenshots/league-of-legends-wild-rift/modal__missions.jpg"
+    ],
+    "rating": 4.23,
+    "screens": [
+      {
+        "type": "menu",
+        "label": "main menu",
+        "path": "screenshots/league-of-legends-wild-rift/menu__main-menu.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "hud",
+        "label": "game summary",
+        "path": "screenshots/league-of-legends-wild-rift/hud__game-summary.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "upgrade",
+        "label": "choose your loadout",
+        "path": "screenshots/league-of-legends-wild-rift/upgrade__choose-your-loadout.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "modal",
+        "label": "academy missions",
+        "path": "screenshots/league-of-legends-wild-rift/modal__academy-missions.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "settings",
+        "label": "champion leaderboard",
+        "path": "screenshots/league-of-legends-wild-rift/settings__champion-leaderboard.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "modal",
+        "label": "missions",
+        "path": "screenshots/league-of-legends-wild-rift/modal__missions.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      }
+    ]
+  },
+  {
+    "slug": "honor-of-kings",
+    "name": "Honor of Kings",
+    "developer": "Level Infinite",
+    "genre": "moba",
+    "orientation": "landscape",
+    "tone": "light",
+    "art_style": "ornate-fantasy-high-contrast",
+    "hud_pattern": "dual-thumb-skill-arc-top-minimap-scoreboard",
+    "nav_pattern": "hero-showcase-lobby-bottom-right-play",
+    "button_style": "gold-trimmed-beveled-action",
+    "typography": "sharp-condensed-sans-tabular",
+    "monetization_ui": "hero-skin-shop-pass-event-hub",
+    "dominant_colors": [
+      "#a79abc",
+      "#c2b9cb",
+      "#7a6687",
+      "#d4d1da"
+    ],
+    "key_takeaway": "Benchmark high-density competitive UI: ultra-clean lobby hierarchy, smooth hero skin showcase, responsive thumb-arc ability layout.",
+    "screenshots": [],
+    "rating": 4.59,
+    "screens": []
+  },
+  {
+    "slug": "bloons-td-6",
+    "name": "Bloons TD 6",
+    "developer": "Ninja Kiwi",
+    "genre": "strategy-td",
+    "orientation": "landscape",
+    "tone": "dark",
+    "art_style": "stylized-cartoon-beveled",
+    "hud_pattern": "top-wave-lives-gold-and-unit-deck-bar",
+    "nav_pattern": "base-or-map-hub-with-bottom-tabs",
+    "button_style": "chunky-wood-stone-or-gold-bevel",
+    "typography": "chunky-display-heavy-outline",
+    "monetization_ui": "chest-timers-card-shop-pass-offers",
+    "dominant_colors": [
+      "#417163",
+      "#2d4030",
+      "#4d5e3e",
+      "#98a563"
+    ],
+    "key_takeaway": "Chunky cartoon TD UI: right-side vertical scrollable tower shop panel, top-left lives/cash/round counters, bottom-right fast-forward Play button.",
+    "screenshots": [
+      "screenshots/bloons-td-6/menu__lobby.jpg",
+      "screenshots/bloons-td-6/shop__hero-mega-bundle.jpg",
+      "screenshots/bloons-td-6/hud__create-match.jpg",
+      "screenshots/bloons-td-6/upgrade__heroes-knowledge.jpg",
+      "screenshots/bloons-td-6/settings__advanced-maps.jpg",
+      "screenshots/bloons-td-6/other__co-op-quadrants.jpg"
+    ],
+    "rating": 4.86,
+    "screens": [
+      {
+        "type": "menu",
+        "label": "lobby",
+        "path": "screenshots/bloons-td-6/menu__lobby.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "shop",
+        "label": "hero mega bundle",
+        "path": "screenshots/bloons-td-6/shop__hero-mega-bundle.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "hud",
+        "label": "create match",
+        "path": "screenshots/bloons-td-6/hud__create-match.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "upgrade",
+        "label": "heroes knowledge",
+        "path": "screenshots/bloons-td-6/upgrade__heroes-knowledge.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "settings",
+        "label": "advanced maps",
+        "path": "screenshots/bloons-td-6/settings__advanced-maps.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "other",
+        "label": "co op quadrants",
+        "path": "screenshots/bloons-td-6/other__co-op-quadrants.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      }
+    ]
+  },
+  {
+    "slug": "pvz-2",
+    "name": "Plants vs. Zombies™ 2",
+    "developer": "PopCap",
+    "genre": "strategy-td",
+    "orientation": "landscape",
+    "tone": "balanced",
+    "art_style": "stylized-cartoon-beveled",
+    "hud_pattern": "top-wave-lives-gold-and-unit-deck-bar",
+    "nav_pattern": "base-or-map-hub-with-bottom-tabs",
+    "button_style": "chunky-wood-stone-or-gold-bevel",
+    "typography": "chunky-display-heavy-outline",
+    "monetization_ui": "chest-timers-card-shop-pass-offers",
+    "dominant_colors": [
+      "#596664",
+      "#68887b",
+      "#493c4e",
+      "#c0cba0"
+    ],
+    "key_takeaway": "Playful lawn-framed UI: left vertical seed-packet tray with cooldown curtains, top-left sun counter, bottom-right plant-food slots & fast-forward.",
+    "screenshots": [],
+    "rating": 4.67,
+    "screens": []
+  },
+  {
+    "slug": "kingdom-rush",
+    "name": "Kingdom Rush Tower Defense TD",
+    "developer": "Ironhide S.A.",
+    "genre": "strategy-td",
+    "orientation": "landscape",
+    "tone": "light",
+    "art_style": "stylized-cartoon-beveled",
+    "hud_pattern": "top-wave-lives-gold-and-unit-deck-bar",
+    "nav_pattern": "base-or-map-hub-with-bottom-tabs",
+    "button_style": "chunky-wood-stone-or-gold-bevel",
+    "typography": "chunky-display-heavy-outline",
+    "monetization_ui": "chest-timers-card-shop-pass-offers",
+    "dominant_colors": [
+      "#84974b",
+      "#706131",
+      "#e3f9d9",
+      "#96dbac"
+    ],
+    "key_takeaway": "Hand-crafted parchment & wood UI: top-left lives/gold/wave badge, bottom-left hero & spell cooldown buttons, radial context ring on tower tap.",
+    "screenshots": [],
+    "rating": 4.83,
+    "screens": []
+  },
+  {
+    "slug": "whiteout-survival",
+    "name": "Whiteout Survival",
+    "developer": "Century Games Pte. Ltd.",
+    "genre": "4x-survival",
+    "orientation": "portrait",
+    "tone": "light",
+    "art_style": "polished-semi-realistic-framed",
+    "hud_pattern": "top-multi-resource-strip-peripheral-quests",
+    "nav_pattern": "live-base-canvas-bottom-nav-drawer",
+    "button_style": "framed-metallic-or-frosted-cta",
+    "typography": "clean-condensed-high-contrast",
+    "monetization_ui": "red-dot-badges-vip-timers-value-packs",
+    "dominant_colors": [
+      "#d5dae4",
+      "#966c73",
+      "#d9dce4",
+      "#dfe3ed"
+    ],
+    "key_takeaway": "Top-grossing 4X portrait HUD: compact dark-blue top resource bar + focal frosted temperature badge, world-space build timers, elevated gold-bordered bottom cards.",
+    "screenshots": [],
+    "rating": 4.59,
+    "screens": []
+  },
+  {
+    "slug": "last-war-survival",
+    "name": "Last War:Survival",
+    "developer": "FUNFLY PTE. LTD.",
+    "genre": "4x-survival",
+    "orientation": "portrait",
+    "tone": "light",
+    "art_style": "polished-semi-realistic-framed",
+    "hud_pattern": "top-multi-resource-strip-peripheral-quests",
+    "nav_pattern": "live-base-canvas-bottom-nav-drawer",
+    "button_style": "framed-metallic-or-frosted-cta",
+    "typography": "clean-condensed-high-contrast",
+    "monetization_ui": "red-dot-badges-vip-timers-value-packs",
+    "dominant_colors": [
+      "#7f4c54",
+      "#c1bfc1",
+      "#cecaca",
+      "#c9c4c4"
+    ],
+    "key_takeaway": "Urgency-driven hybrid 4X UI: bold red notification dots, persistent bottom quest bar guiding next tap, clear green upgrade CTAs.",
+    "screenshots": [],
+    "rating": 4.74,
+    "screens": []
+  },
+  {
+    "slug": "rise-of-kingdoms",
+    "name": "Rise of Kingdoms",
+    "developer": "Lilith Games",
+    "genre": "4x-survival",
+    "orientation": "landscape",
+    "tone": "balanced",
+    "art_style": "polished-semi-realistic-framed",
+    "hud_pattern": "top-multi-resource-strip-peripheral-quests",
+    "nav_pattern": "live-base-canvas-bottom-nav-drawer",
+    "button_style": "framed-metallic-or-frosted-cta",
+    "typography": "clean-condensed-high-contrast",
+    "monetization_ui": "red-dot-badges-vip-timers-value-packs",
+    "dominant_colors": [
+      "#a64732",
+      "#c36a47",
+      "#612c22",
+      "#d19155"
+    ],
+    "key_takeaway": "Rich parchment/gold strategy HUD: top-left governor power/VIP, top-right 4 resources + gems, collapsible bottom-right menu drawer to keep map open.",
+    "screenshots": [],
+    "rating": 4.49,
+    "screens": []
+  },
+  {
+    "slug": "state-of-survival",
+    "name": "State of Survival: Zombie War",
+    "developer": "FunPlus International AG",
+    "genre": "4x-survival",
+    "orientation": "landscape",
+    "tone": "dark",
+    "art_style": "polished-semi-realistic-framed",
+    "hud_pattern": "top-multi-resource-strip-peripheral-quests",
+    "nav_pattern": "live-base-canvas-bottom-nav-drawer",
+    "button_style": "framed-metallic-or-frosted-cta",
+    "typography": "clean-condensed-high-contrast",
+    "monetization_ui": "red-dot-badges-vip-timers-value-packs",
+    "dominant_colors": [
+      "#5d6970",
+      "#111216",
+      "#404144",
+      "#80848a"
+    ],
+    "key_takeaway": "Gritty survival dark-olive HUD: left quest tracker with instant 'Go' CTA, top resource bar, clear alliance help floating button.",
+    "screenshots": [],
+    "rating": 4.65,
+    "screens": []
+  },
+  {
+    "slug": "evony",
+    "name": "Evony",
+    "developer": "TOP GAMES INC.",
+    "genre": "4x-survival",
+    "orientation": "portrait",
+    "tone": "balanced",
+    "art_style": "polished-semi-realistic-framed",
+    "hud_pattern": "top-multi-resource-strip-peripheral-quests",
+    "nav_pattern": "live-base-canvas-bottom-nav-drawer",
+    "button_style": "framed-metallic-or-frosted-cta",
+    "typography": "clean-condensed-high-contrast",
+    "monetization_ui": "red-dot-badges-vip-timers-value-packs",
+    "dominant_colors": [
+      "#a49f9b",
+      "#705c54",
+      "#988e80",
+      "#aaab99"
+    ],
+    "key_takeaway": "High-density 4X conversion UI: bright golden event ribbons, persistent quest guidance bar, bold multi-tier bundle cards with % value tags.",
+    "screenshots": [],
+    "rating": 3.98,
+    "screens": []
+  },
+  {
+    "slug": "hay-day",
+    "name": "Hay Day",
+    "developer": "Supercell",
+    "genre": "4x-survival",
+    "orientation": "landscape",
+    "tone": "light",
+    "art_style": "polished-semi-realistic-framed",
+    "hud_pattern": "top-multi-resource-strip-peripheral-quests",
+    "nav_pattern": "live-base-canvas-bottom-nav-drawer",
+    "button_style": "framed-metallic-or-frosted-cta",
+    "typography": "clean-condensed-high-contrast",
+    "monetization_ui": "red-dot-badges-vip-timers-value-packs",
+    "dominant_colors": [
+      "#b8a64a",
+      "#926b2b",
+      "#e9ebd3",
+      "#9bcfaa"
+    ],
+    "key_takeaway": "Warm tactile farm UI: zero clutter on canvas, radial pop-out crop/tool wheel on tap, clean top-right coin/diamond/XP bar.",
+    "screenshots": [],
+    "rating": 4.7,
+    "screens": []
+  },
+  {
+    "slug": "township",
+    "name": "Township",
+    "developer": "Playrix",
+    "genre": "4x-survival",
+    "orientation": "portrait",
+    "tone": "balanced",
+    "art_style": "polished-semi-realistic-framed",
+    "hud_pattern": "top-multi-resource-strip-peripheral-quests",
+    "nav_pattern": "live-base-canvas-bottom-nav-drawer",
+    "button_style": "framed-metallic-or-frosted-cta",
+    "typography": "clean-condensed-high-contrast",
+    "monetization_ui": "red-dot-badges-vip-timers-value-packs",
+    "dominant_colors": [
+      "#59a555",
+      "#b05e48",
+      "#485f48",
+      "#b2a369"
+    ],
+    "key_takeaway": "Friendly bright town-builder UI: rounded cream modals, clear ingredient count badges (e.g. 2/3 in red vs green), uncluttered bottom-left/right action buttons.",
+    "screenshots": [],
+    "rating": 4.75,
+    "screens": []
+  },
+  {
+    "slug": "boom-beach",
+    "name": "Boom Beach: War Strategy Game",
+    "developer": "Supercell",
+    "genre": "4x-survival",
+    "orientation": "landscape",
+    "tone": "balanced",
+    "art_style": "polished-semi-realistic-framed",
+    "hud_pattern": "top-multi-resource-strip-peripheral-quests",
+    "nav_pattern": "live-base-canvas-bottom-nav-drawer",
+    "button_style": "framed-metallic-or-frosted-cta",
+    "typography": "clean-condensed-high-contrast",
+    "monetization_ui": "red-dot-badges-vip-timers-value-packs",
+    "dominant_colors": [
+      "#8eb3b3",
+      "#3f6b60",
+      "#898966",
+      "#e1e3d6"
+    ],
+    "key_takeaway": "Crisp tropical Supercell UI: top-center stacked wood/stone/iron/gold bars, bottom-left map compass, clean translucent gunboat ability bar in battle.",
+    "screenshots": [],
+    "rating": 4.71,
+    "screens": []
+  },
+  {
+    "slug": "genshin-impact",
+    "name": "Genshin Impact",
+    "developer": "COGNOSPHERE PTE. LTD.",
+    "genre": "rpg-gacha",
+    "orientation": "landscape",
+    "tone": "balanced",
+    "art_style": "sleek-anime-or-dark-fantasy",
+    "hud_pattern": "minimal-translucent-combat-hud-bottom-right-skills",
+    "nav_pattern": "live-character-lobby-side-menu-banners",
+    "button_style": "clean-sharp-glass-or-gold-frame",
+    "typography": "refined-sans-with-stylized-headers",
+    "monetization_ui": "gacha-banner-pity-counter-monthly-card",
+    "dominant_colors": [
+      "#565c6b",
+      "#373a49",
+      "#9596a4",
+      "#f8f4ea"
+    ],
+    "key_takeaway": "Minimal translucent white icon HUD over 3D world: top-left circular minimap, right-edge party switcher, ergonomic bottom-right jump/sprint/skill/burst arc.",
+    "screenshots": [
+      "screenshots/genshin-impact-mobile/shop__shop.jpg",
+      "screenshots/genshin-impact-mobile/hud__combat-talent.jpg",
+      "screenshots/genshin-impact-mobile/upgrade__character-archive.jpg",
+      "screenshots/genshin-impact-mobile/modal__achievements.jpg",
+      "screenshots/genshin-impact-mobile/hud__start-game.jpg",
+      "screenshots/genshin-impact-mobile/modal__adventure-rank-rewards.jpg"
+    ],
+    "rating": 4.23,
+    "screens": [
+      {
+        "type": "shop",
+        "label": "shop",
+        "path": "screenshots/genshin-impact-mobile/shop__shop.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "hud",
+        "label": "combat talent",
+        "path": "screenshots/genshin-impact-mobile/hud__combat-talent.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "upgrade",
+        "label": "character archive",
+        "path": "screenshots/genshin-impact-mobile/upgrade__character-archive.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "modal",
+        "label": "achievements",
+        "path": "screenshots/genshin-impact-mobile/modal__achievements.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "hud",
+        "label": "start game",
+        "path": "screenshots/genshin-impact-mobile/hud__start-game.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "modal",
+        "label": "adventure rank rewards",
+        "path": "screenshots/genshin-impact-mobile/modal__adventure-rank-rewards.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      }
+    ]
+  },
+  {
+    "slug": "honkai-star-rail",
+    "name": "Honkai: Star Rail",
+    "developer": "COGNOSPHERE PTE. LTD.",
+    "genre": "rpg-gacha",
+    "orientation": "landscape",
+    "tone": "dark",
+    "art_style": "sleek-anime-or-dark-fantasy",
+    "hud_pattern": "minimal-translucent-combat-hud-bottom-right-skills",
+    "nav_pattern": "live-character-lobby-side-menu-banners",
+    "button_style": "clean-sharp-glass-or-gold-frame",
+    "typography": "refined-sans-with-stylized-headers",
+    "monetization_ui": "gacha-banner-pity-counter-monthly-card",
+    "dominant_colors": [
+      "#0f1014",
+      "#545766",
+      "#474452",
+      "#2e1e27"
+    ],
+    "key_takeaway": "Sleek sci-fi anime UI: top-left turn-order action timeline, bottom-left 4-hero HP/Ultimate gauges, bottom-right 2-button Skill/Basic attack with SP pips.",
+    "screenshots": [
+      "screenshots/honkai-star-rail/menu__character-menu.jpg",
+      "screenshots/honkai-star-rail/shop__battle-pass.jpg",
+      "screenshots/honkai-star-rail/hud__hud-5.jpg",
+      "screenshots/honkai-star-rail/upgrade__character-details.jpg",
+      "screenshots/honkai-star-rail/modal__achievements.jpg",
+      "screenshots/honkai-star-rail/settings__chat-log.jpg"
+    ],
+    "rating": 4.4,
+    "screens": [
+      {
+        "type": "menu",
+        "label": "character menu",
+        "path": "screenshots/honkai-star-rail/menu__character-menu.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "shop",
+        "label": "battle pass",
+        "path": "screenshots/honkai-star-rail/shop__battle-pass.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "hud",
+        "label": "hud 5",
+        "path": "screenshots/honkai-star-rail/hud__hud-5.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "upgrade",
+        "label": "character details",
+        "path": "screenshots/honkai-star-rail/upgrade__character-details.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "modal",
+        "label": "achievements",
+        "path": "screenshots/honkai-star-rail/modal__achievements.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "settings",
+        "label": "chat log",
+        "path": "screenshots/honkai-star-rail/settings__chat-log.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      }
+    ]
+  },
+  {
+    "slug": "zenless-zone-zero",
+    "name": "Zenless Zone Zero",
+    "developer": "COGNOSPHERE PTE. LTD.",
+    "genre": "rpg-gacha",
+    "orientation": "landscape",
+    "tone": "dark",
+    "art_style": "sleek-anime-or-dark-fantasy",
+    "hud_pattern": "minimal-translucent-combat-hud-bottom-right-skills",
+    "nav_pattern": "live-character-lobby-side-menu-banners",
+    "button_style": "clean-sharp-glass-or-gold-frame",
+    "typography": "refined-sans-with-stylized-headers",
+    "monetization_ui": "gacha-banner-pity-counter-monthly-card",
+    "dominant_colors": [
+      "#32345a",
+      "#131e3b",
+      "#4d5d88",
+      "#7c8eae"
+    ],
+    "key_takeaway": "Bold street-pop / comic brutalist UI: high-contrast neon lime/orange/black, dynamic skewed cards, punchy kinetic transitions and oversized typography.",
+    "screenshots": [],
+    "rating": 4.08,
+    "screens": []
+  },
+  {
+    "slug": "arknights",
+    "name": "Arknights",
+    "developer": "YOSTAR LIMITED",
+    "genre": "rpg-gacha",
+    "orientation": "landscape",
+    "tone": "balanced",
+    "art_style": "sleek-anime-or-dark-fantasy",
+    "hud_pattern": "minimal-translucent-combat-hud-bottom-right-skills",
+    "nav_pattern": "live-character-lobby-side-menu-banners",
+    "button_style": "clean-sharp-glass-or-gold-frame",
+    "typography": "refined-sans-with-stylized-headers",
+    "monetization_ui": "gacha-banner-pity-counter-monthly-card",
+    "dominant_colors": [
+      "#131a23",
+      "#3f3c46",
+      "#6e7075",
+      "#8f9fa0"
+    ],
+    "key_takeaway": "Tactical minimalist sci-fi UI: sharp 0-2px corners, dark charcoal/white/orange palette, ultra-legible grid info, clean top speed/pause and bottom-right DP strip.",
+    "screenshots": [],
+    "rating": 4.66,
+    "screens": []
+  },
+  {
+    "slug": "afk-arena",
+    "name": "AFK Arena",
+    "developer": "Lilith Games",
+    "genre": "rpg-gacha",
+    "orientation": "portrait",
+    "tone": "balanced",
+    "art_style": "sleek-anime-or-dark-fantasy",
+    "hud_pattern": "minimal-translucent-combat-hud-bottom-right-skills",
+    "nav_pattern": "live-character-lobby-side-menu-banners",
+    "button_style": "clean-sharp-glass-or-gold-frame",
+    "typography": "refined-sans-with-stylized-headers",
+    "monetization_ui": "gacha-banner-pity-counter-monthly-card",
+    "dominant_colors": [
+      "#6d8b8f",
+      "#3f5148",
+      "#89bdae",
+      "#d6ead2"
+    ],
+    "key_takeaway": "Portrait idle-RPG benchmark: 5-tab bottom bar (Campaign/Dark Forest/Ranhorn/Heroes/Chat), big gold BATTLE button, bottom 5-hero portrait ultimates in combat.",
+    "screenshots": [],
+    "rating": 4.71,
+    "screens": []
+  },
+  {
+    "slug": "afk-journey",
+    "name": "AFK Journey",
+    "developer": "Farlight Games",
+    "genre": "rpg-gacha",
+    "orientation": "landscape",
+    "tone": "dark",
+    "art_style": "sleek-anime-or-dark-fantasy",
+    "hud_pattern": "minimal-translucent-combat-hud-bottom-right-skills",
+    "nav_pattern": "live-character-lobby-side-menu-banners",
+    "button_style": "clean-sharp-glass-or-gold-frame",
+    "typography": "refined-sans-with-stylized-headers",
+    "monetization_ui": "gacha-banner-pity-counter-monthly-card",
+    "dominant_colors": [
+      "#20272e",
+      "#141117",
+      "#3c403b",
+      "#62624d"
+    ],
+    "key_takeaway": "Painterly storybook portrait UI: warm parchment & soft gold accents, floating minimal quest tracker, clean bottom-nav tabs with red-dot guidance.",
+    "screenshots": [],
+    "rating": 4.83,
+    "screens": []
+  },
+  {
+    "slug": "raid-shadow-legends",
+    "name": "RAID: Shadow Legends",
+    "developer": "Plarium Global Ltd",
+    "genre": "rpg-gacha",
+    "orientation": "landscape",
+    "tone": "balanced",
+    "art_style": "sleek-anime-or-dark-fantasy",
+    "hud_pattern": "minimal-translucent-combat-hud-bottom-right-skills",
+    "nav_pattern": "live-character-lobby-side-menu-banners",
+    "button_style": "clean-sharp-glass-or-gold-frame",
+    "typography": "refined-sans-with-stylized-headers",
+    "monetization_ui": "gacha-banner-pity-counter-monthly-card",
+    "dominant_colors": [
+      "#4e3b3b",
+      "#a74e34",
+      "#b66b4a",
+      "#bb8965"
+    ],
+    "key_takeaway": "Dark ornate fantasy RPG UI: metallic gold borders, detailed rarity frames (blue/purple/gold), bottom-right turn-based skill bar with cooldown badges.",
+    "screenshots": [],
+    "rating": 4.71,
+    "screens": []
+  },
+  {
+    "slug": "summoners-war",
+    "name": "Summoners War",
+    "developer": "Com2uS Corp.",
+    "genre": "rpg-gacha",
+    "orientation": "landscape",
+    "tone": "dark",
+    "art_style": "sleek-anime-or-dark-fantasy",
+    "hud_pattern": "minimal-translucent-combat-hud-bottom-right-skills",
+    "nav_pattern": "live-character-lobby-side-menu-banners",
+    "button_style": "clean-sharp-glass-or-gold-frame",
+    "typography": "refined-sans-with-stylized-headers",
+    "monetization_ui": "gacha-banner-pity-counter-monthly-card",
+    "dominant_colors": [
+      "#3d655c",
+      "#2f2c22",
+      "#75a491",
+      "#a53a2c"
+    ],
+    "key_takeaway": "Classic gacha RPG HUD: bottom-right skill icons with clear elemental color coding, top-right 3x speed & auto-battle toggles.",
+    "screenshots": [],
+    "rating": 4.24,
+    "screens": []
+  },
+  {
+    "slug": "fate-grand-order",
+    "name": "Fate/Grand Order (English)",
+    "developer": "Aniplex Inc.",
+    "genre": "rpg-gacha",
+    "orientation": "landscape",
+    "tone": "balanced",
+    "art_style": "sleek-anime-or-dark-fantasy",
+    "hud_pattern": "minimal-translucent-combat-hud-bottom-right-skills",
+    "nav_pattern": "live-character-lobby-side-menu-banners",
+    "button_style": "clean-sharp-glass-or-gold-frame",
+    "typography": "refined-sans-with-stylized-headers",
+    "monetization_ui": "gacha-banner-pity-counter-monthly-card",
+    "dominant_colors": [
+      "#dde5f4",
+      "#9cafd9",
+      "#495a93",
+      "#5586c9"
+    ],
+    "key_takeaway": "Card-command RPG UI: bold bottom-right ATTACK button expanding into 5 command cards, crisp bottom 3-servant HP/NP percentage bars.",
+    "screenshots": [],
+    "rating": 4.45,
+    "screens": []
+  },
+  {
+    "slug": "wuthering-waves",
+    "name": "Wuthering Waves",
+    "developer": "KURO GAMES",
+    "genre": "rpg-gacha",
+    "orientation": "landscape",
+    "tone": "balanced",
+    "art_style": "sleek-anime-or-dark-fantasy",
+    "hud_pattern": "minimal-translucent-combat-hud-bottom-right-skills",
+    "nav_pattern": "live-character-lobby-side-menu-banners",
+    "button_style": "clean-sharp-glass-or-gold-frame",
+    "typography": "refined-sans-with-stylized-headers",
+    "monetization_ui": "gacha-banner-pity-counter-monthly-card",
+    "dominant_colors": [
+      "#8a6f69",
+      "#62443d",
+      "#a49593",
+      "#ecd1c1"
+    ],
+    "key_takeaway": "Sleek dark-glass action RPG HUD: translucent minimalist white icons, bottom-center forte gauge + HP, ergonomic bottom-right dodge/attack/echo/liberation arc.",
+    "screenshots": [],
+    "rating": 4.65,
+    "screens": []
+  },
+  {
+    "slug": "egg-inc",
+    "name": "Egg, Inc.",
+    "developer": "Auxbrain, Inc.",
+    "genre": "idle-sim",
+    "orientation": "portrait",
+    "tone": "light",
+    "art_style": "clean-playful-vector",
+    "hud_pattern": "top-big-number-currency-bottom-upgrade-drawer",
+    "nav_pattern": "live-world-with-bottom-action-tabs",
+    "button_style": "bright-green-upgrade-with-cost-pill",
+    "typography": "bold-rounded-tabular-abbreviated",
+    "monetization_ui": "x2-ad-boost-piggy-bank-prestige-packs",
+    "dominant_colors": [
+      "#ffffff",
+      "#a4a6b3",
+      "#5b485d",
+      "#e7e8ec"
+    ],
+    "key_takeaway": "Clean flat-vector idle UI: giant red hold-to-hatch button bottom-center, top cash/sec & egg-value bar, crisp white slide-up research/hab/vehicle sheets.",
+    "screenshots": [],
+    "rating": 4.8,
+    "screens": []
+  },
+  {
+    "slug": "adventure-capitalist",
+    "name": "AdVenture Capitalist Tycoon",
+    "developer": "Hyper Hippo Publishing Ltd.",
+    "genre": "idle-sim",
+    "orientation": "portrait",
+    "tone": "balanced",
+    "art_style": "clean-playful-vector",
+    "hud_pattern": "top-big-number-currency-bottom-upgrade-drawer",
+    "nav_pattern": "live-world-with-bottom-action-tabs",
+    "button_style": "bright-green-upgrade-with-cost-pill",
+    "typography": "bold-rounded-tabular-abbreviated",
+    "monetization_ui": "x2-ad-boost-piggy-bank-prestige-packs",
+    "dominant_colors": [
+      "#2a4d67",
+      "#3f704b",
+      "#e8ba5e",
+      "#7a9063"
+    ],
+    "key_takeaway": "Playful money-green tycoon UI: vertical list of business cards with filling progress bars, buy-multiplier toggle (x1/x10/x100/Max) top-right.",
+    "screenshots": [],
+    "rating": 4.72,
+    "screens": []
+  },
+  {
+    "slug": "eatventure",
+    "name": "Eatventure",
+    "developer": "Lessmore GmbH",
+    "genre": "idle-sim",
+    "orientation": "portrait",
+    "tone": "balanced",
+    "art_style": "clean-playful-vector",
+    "hud_pattern": "top-big-number-currency-bottom-upgrade-drawer",
+    "nav_pattern": "live-world-with-bottom-action-tabs",
+    "button_style": "bright-green-upgrade-with-cost-pill",
+    "typography": "bold-rounded-tabular-abbreviated",
+    "monetization_ui": "x2-ad-boost-piggy-bank-prestige-packs",
+    "dominant_colors": [
+      "#d3cab6",
+      "#8fbb81",
+      "#4a6493",
+      "#7d9793"
+    ],
+    "key_takeaway": "Ultra-clean hybrid-idle UI: uncluttered top coin/gem bar, world-space circular upgrade arrows with red-dot badges, bottom-right station upgrade drawer.",
+    "screenshots": [],
+    "rating": 4.77,
+    "screens": []
+  },
+  {
+    "slug": "legend-of-slime",
+    "name": "Legend of Slime: Idle RPG",
+    "developer": "LoadComplete",
+    "genre": "idle-sim",
+    "orientation": "portrait",
+    "tone": "balanced",
+    "art_style": "clean-playful-vector",
+    "hud_pattern": "top-big-number-currency-bottom-upgrade-drawer",
+    "nav_pattern": "live-world-with-bottom-action-tabs",
+    "button_style": "bright-green-upgrade-with-cost-pill",
+    "typography": "bold-rounded-tabular-abbreviated",
+    "monetization_ui": "x2-ad-boost-piggy-bank-prestige-packs",
+    "dominant_colors": [
+      "#6c7663",
+      "#493a31",
+      "#c4e2da",
+      "#c5b67b"
+    ],
+    "key_takeaway": "Split-screen idle RPG: top 45% live auto-battle canvas, bottom 55% tabbed stat/gear/companion upgrade list with hold-to-level green buttons.",
+    "screenshots": [],
+    "rating": 4.66,
+    "screens": []
+  },
+  {
+    "slug": "sims-freeplay",
+    "name": "The Sims™ FreePlay",
+    "developer": "Electronic Arts",
+    "genre": "idle-sim",
+    "orientation": "landscape",
+    "tone": "balanced",
+    "art_style": "clean-playful-vector",
+    "hud_pattern": "top-big-number-currency-bottom-upgrade-drawer",
+    "nav_pattern": "live-world-with-bottom-action-tabs",
+    "button_style": "bright-green-upgrade-with-cost-pill",
+    "typography": "bold-rounded-tabular-abbreviated",
+    "monetization_ui": "x2-ad-boost-piggy-bank-prestige-packs",
+    "dominant_colors": [
+      "#876b5a",
+      "#573c2c",
+      "#c7924b",
+      "#cab689"
+    ],
+    "key_takeaway": "Clean translucent white/blue lifestyle UI: bottom-left active Sim switcher, top Simoleon/LP/SP bar, crisp icon-only circular action bubbles.",
+    "screenshots": [],
+    "rating": 4.58,
+    "screens": []
+  },
+  {
+    "slug": "my-singing-monsters",
+    "name": "My Singing Monsters",
+    "developer": "Big Blue Bubble",
+    "genre": "idle-sim",
+    "orientation": "landscape",
+    "tone": "dark",
+    "art_style": "clean-playful-vector",
+    "hud_pattern": "top-big-number-currency-bottom-upgrade-drawer",
+    "nav_pattern": "live-world-with-bottom-action-tabs",
+    "button_style": "bright-green-upgrade-with-cost-pill",
+    "typography": "bold-rounded-tabular-abbreviated",
+    "monetization_ui": "x2-ad-boost-piggy-bank-prestige-packs",
+    "dominant_colors": [
+      "#643d2f",
+      "#2c2026",
+      "#826151",
+      "#99896c"
+    ],
+    "key_takeaway": "Playful organic fantasy UI: chunky wood/leaf frames, bottom-right Market/Monsters/Map buttons, clean top currency bar.",
+    "screenshots": [],
+    "rating": 4.85,
+    "screens": []
+  },
+  {
+    "slug": "stardew-valley",
+    "name": "Stardew Valley",
+    "developer": "ConcernedApe",
+    "genre": "idle-sim",
+    "orientation": "landscape",
+    "tone": "balanced",
+    "art_style": "clean-playful-vector",
+    "hud_pattern": "top-big-number-currency-bottom-upgrade-drawer",
+    "nav_pattern": "live-world-with-bottom-action-tabs",
+    "button_style": "bright-green-upgrade-with-cost-pill",
+    "typography": "bold-rounded-tabular-abbreviated",
+    "monetization_ui": "x2-ad-boost-piggy-bank-prestige-packs",
+    "dominant_colors": [
+      "#9f4a24",
+      "#4da6e4",
+      "#de9c61",
+      "#4d3f46"
+    ],
+    "key_takeaway": "Warm pixel-parchment UI: left vertical scrollable inventory hotbar (thumb-friendly), top-right clock/day/gold box, bottom-right energy/HP vertical bars.",
+    "screenshots": [],
+    "rating": 4.81,
+    "screens": []
+  },
+  {
+    "slug": "plague-inc",
+    "name": "Plague Inc.",
+    "developer": "Ndemic Creations",
+    "genre": "idle-sim",
+    "orientation": "landscape",
+    "tone": "balanced",
+    "art_style": "clean-playful-vector",
+    "hud_pattern": "top-big-number-currency-bottom-upgrade-drawer",
+    "nav_pattern": "live-world-with-bottom-action-tabs",
+    "button_style": "bright-green-upgrade-with-cost-pill",
+    "typography": "bold-rounded-tabular-abbreviated",
+    "monetization_ui": "x2-ad-boost-piggy-bank-prestige-packs",
+    "dominant_colors": [
+      "#823129",
+      "#293034",
+      "#efbc58",
+      "#45b6b1"
+    ],
+    "key_takeaway": "Clinical biohazard red/dark-slate UI: top news ticker, bottom-left World/Disease buttons, bottom-right orange DNA points counter & infection/cure bars.",
+    "screenshots": [],
+    "rating": 4.81,
+    "screens": []
+  },
+  {
+    "slug": "marvel-snap",
+    "name": "MARVEL SNAP - Hero Card Game",
+    "developer": "Second Dinner Studios Inc.",
+    "genre": "card-deckbuilder",
+    "orientation": "landscape",
+    "tone": "dark",
+    "art_style": "tactile-board-high-contrast",
+    "hud_pattern": "hand-arc-bottom-energy-and-end-turn-right",
+    "nav_pattern": "deck-collection-and-play-tabs",
+    "button_style": "tactile-colored-pill-or-turn-orb",
+    "typography": "crisp-bold-large-stat-badges",
+    "monetization_ui": "card-variants-season-pass-bundles",
+    "dominant_colors": [
+      "#0b0c1e",
+      "#957883",
+      "#5c313f",
+      "#220e18"
+    ],
+    "key_takeaway": "Benchmark portrait card UI: 3 vertical location lanes center, bottom curved card hand, bottom-center glowing energy orb, bottom-right END TURN button, top SNAP cube.",
+    "screenshots": [],
+    "rating": 4.69,
+    "screens": []
+  },
+  {
+    "slug": "hearthstone",
+    "name": "Hearthstone",
+    "developer": "",
+    "genre": "card-deckbuilder",
+    "orientation": "landscape",
+    "tone": "balanced",
+    "art_style": "tactile-board-high-contrast",
+    "hud_pattern": "hand-arc-bottom-energy-and-end-turn-right",
+    "nav_pattern": "deck-collection-and-play-tabs",
+    "button_style": "tactile-colored-pill-or-turn-orb",
+    "typography": "crisp-bold-large-stat-badges",
+    "monetization_ui": "card-variants-season-pass-bundles",
+    "dominant_colors": [],
+    "key_takeaway": "Tactile tavern wood/stone UI: bottom fan card hand, right-edge glowing END TURN button + mana crystal bar, unmistakable green playable card glow.",
+    "screenshots": [],
+    "rating": 0,
+    "screens": []
+  },
+  {
+    "slug": "balatro",
+    "name": "Balatro",
+    "developer": "Playstack Ltd",
+    "genre": "card-deckbuilder",
+    "orientation": "landscape",
+    "tone": "balanced",
+    "art_style": "tactile-board-high-contrast",
+    "hud_pattern": "hand-arc-bottom-energy-and-end-turn-right",
+    "nav_pattern": "deck-collection-and-play-tabs",
+    "button_style": "tactile-colored-pill-or-turn-orb",
+    "typography": "crisp-bold-large-stat-badges",
+    "monetization_ui": "card-variants-season-pass-bundles",
+    "dominant_colors": [
+      "#41705a",
+      "#162f40",
+      "#47494b",
+      "#5f8e87"
+    ],
+    "key_takeaway": "Masterclass high-contrast math HUD: left dark sidebar with unmistakable Blue Chips × Red Mult boxes, Hands/Discards counters, crisp neon-lit poker table.",
+    "screenshots": [],
+    "rating": 4.96,
+    "screens": []
+  },
+  {
+    "slug": "slay-the-spire",
+    "name": "Slay the Spire+",
+    "developer": "Humble Bundle",
+    "genre": "card-deckbuilder",
+    "orientation": "landscape",
+    "tone": "dark",
+    "art_style": "tactile-board-high-contrast",
+    "hud_pattern": "hand-arc-bottom-energy-and-end-turn-right",
+    "nav_pattern": "deck-collection-and-play-tabs",
+    "button_style": "tactile-colored-pill-or-turn-orb",
+    "typography": "crisp-bold-large-stat-badges",
+    "monetization_ui": "card-variants-season-pass-bundles",
+    "dominant_colors": [
+      "#090101",
+      "#230404",
+      "#4b4139",
+      "#392519"
+    ],
+    "key_takeaway": "Readable dark-fantasy deckbuilder HUD: top single-row relic/HP/gold/floor bar, bottom-left glowing energy orb + draw pile, bottom-right END TURN + discard pile.",
+    "screenshots": [],
+    "rating": 4.46,
+    "screens": []
+  },
+  {
+    "slug": "tft",
+    "name": "TFT: Teamfight Tactics",
+    "developer": "Riot Games",
+    "genre": "card-deckbuilder",
+    "orientation": "landscape",
+    "tone": "balanced",
+    "art_style": "tactile-board-high-contrast",
+    "hud_pattern": "hand-arc-bottom-energy-and-end-turn-right",
+    "nav_pattern": "deck-collection-and-play-tabs",
+    "button_style": "tactile-colored-pill-or-turn-orb",
+    "typography": "crisp-bold-large-stat-badges",
+    "monetization_ui": "card-variants-season-pass-bundles",
+    "dominant_colors": [
+      "#184a78",
+      "#5f88a2",
+      "#77a4bc",
+      "#48586d"
+    ],
+    "key_takeaway": "Compact mobile autobattler HUD: top-center stage/round timer, bottom collapsible 5-card champion shop drawer + gold interest pips, left trait synergy tracker.",
+    "screenshots": [
+      "screenshots/teamfight-tactics-mobile/menu__lobby.jpg",
+      "screenshots/teamfight-tactics-mobile/shop__store.jpg",
+      "screenshots/teamfight-tactics-mobile/hud__arena-skins-2.jpg",
+      "screenshots/teamfight-tactics-mobile/menu__main-menu.jpg",
+      "screenshots/teamfight-tactics-mobile/hud__arena-skins.jpg",
+      "screenshots/teamfight-tactics-mobile/hud__audio.jpg"
+    ],
+    "rating": 4.51,
+    "screens": [
+      {
+        "type": "menu",
+        "label": "lobby",
+        "path": "screenshots/teamfight-tactics-mobile/menu__lobby.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "shop",
+        "label": "store",
+        "path": "screenshots/teamfight-tactics-mobile/shop__store.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "hud",
+        "label": "arena skins 2",
+        "path": "screenshots/teamfight-tactics-mobile/hud__arena-skins-2.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "menu",
+        "label": "main menu",
+        "path": "screenshots/teamfight-tactics-mobile/menu__main-menu.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "hud",
+        "label": "arena skins",
+        "path": "screenshots/teamfight-tactics-mobile/hud__arena-skins.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "hud",
+        "label": "audio",
+        "path": "screenshots/teamfight-tactics-mobile/hud__audio.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      }
+    ]
+  },
+  {
+    "slug": "yugioh-master-duel",
+    "name": "Yu-Gi-Oh! Master Duel",
+    "developer": "KONAMI",
+    "genre": "card-deckbuilder",
+    "orientation": "landscape",
+    "tone": "dark",
+    "art_style": "tactile-board-high-contrast",
+    "hud_pattern": "hand-arc-bottom-energy-and-end-turn-right",
+    "nav_pattern": "deck-collection-and-play-tabs",
+    "button_style": "tactile-colored-pill-or-turn-orb",
+    "typography": "crisp-bold-large-stat-badges",
+    "monetization_ui": "card-variants-season-pass-bundles",
+    "dominant_colors": [
+      "#6567a5",
+      "#8a9bc1",
+      "#1e1c49",
+      "#4c2f73"
+    ],
+    "key_takeaway": "Sleek dark-tech card duel UI: glowing cyan/red LP bars in opposite corners, clear phase indicator right, crisp card-preview inspector on left.",
+    "screenshots": [],
+    "rating": 4.87,
+    "screens": []
+  },
+  {
+    "slug": "asphalt-legends",
+    "name": "Asphalt Legends - Racing Game",
+    "developer": "Gameloft",
+    "genre": "racing-sports",
+    "orientation": "landscape",
+    "tone": "dark",
+    "art_style": "sleek-high-speed-skewed",
+    "hud_pattern": "top-position-timer-speedo-bottom-corner-controls",
+    "nav_pattern": "garage-or-stadium-3d-hub-bottom-right-race",
+    "button_style": "slanted-parallelogram-neon-accent",
+    "typography": "italic-condensed-monospace-timers",
+    "monetization_ui": "blueprint-packs-season-pass-fuel-timer",
+    "dominant_colors": [
+      "#090b10",
+      "#301524",
+      "#7a4e56",
+      "#9a838c"
+    ],
+    "key_takeaway": "High-energy skewed motorsport HUD: slanted neon/dark strips, top-center nitro bar, top-right italic speedo & monospace timer, translucent bottom-corner drift/nitro.",
+    "screenshots": [
+      "screenshots/asphalt-9-legends/menu__asphalt-9-legends-title-screen.jpg",
+      "screenshots/asphalt-9-legends/shop__shop-item-info-overlay.jpg",
+      "screenshots/asphalt-9-legends/hud__game-news-announcements.jpg",
+      "screenshots/asphalt-9-legends/modal__progression-achievements.jpg",
+      "screenshots/asphalt-9-legends/settings__settings-driving-mode-controls.jpg",
+      "screenshots/asphalt-9-legends/menu__car-customization-menu.jpg"
+    ],
+    "rating": 4.77,
+    "screens": [
+      {
+        "type": "menu",
+        "label": "asphalt 9 legends title screen",
+        "path": "screenshots/asphalt-9-legends/menu__asphalt-9-legends-title-screen.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "shop",
+        "label": "shop item info overlay",
+        "path": "screenshots/asphalt-9-legends/shop__shop-item-info-overlay.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "hud",
+        "label": "game news announcements",
+        "path": "screenshots/asphalt-9-legends/hud__game-news-announcements.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "modal",
+        "label": "progression achievements",
+        "path": "screenshots/asphalt-9-legends/modal__progression-achievements.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "settings",
+        "label": "settings driving mode controls",
+        "path": "screenshots/asphalt-9-legends/settings__settings-driving-mode-controls.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "menu",
+        "label": "car customization menu",
+        "path": "screenshots/asphalt-9-legends/menu__car-customization-menu.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      }
+    ]
+  },
+  {
+    "slug": "hill-climb-racing-2",
+    "name": "Hill Climb Racing 2",
+    "developer": "Fingersoft",
+    "genre": "racing-sports",
+    "orientation": "landscape",
+    "tone": "balanced",
+    "art_style": "sleek-high-speed-skewed",
+    "hud_pattern": "top-position-timer-speedo-bottom-corner-controls",
+    "nav_pattern": "garage-or-stadium-3d-hub-bottom-right-race",
+    "button_style": "slanted-parallelogram-neon-accent",
+    "typography": "italic-condensed-monospace-timers",
+    "monetization_ui": "blueprint-packs-season-pass-fuel-timer",
+    "dominant_colors": [
+      "#bdd4bc",
+      "#444529",
+      "#61c6b9",
+      "#8c8b5f"
+    ],
+    "key_takeaway": "Bold cartoon arcade racing HUD: bottom-left Brake & bottom-right Gas oversized pedals, top-center RPM/boost gauge & fuel bar with red warning flash.",
+    "screenshots": [],
+    "rating": 4.67,
+    "screens": []
+  },
+  {
+    "slug": "real-racing-3",
+    "name": "Gran Velocita - Real Driving",
+    "developer": "Dorian Dragoi",
+    "genre": "racing-sports",
+    "orientation": "landscape",
+    "tone": "balanced",
+    "art_style": "sleek-high-speed-skewed",
+    "hud_pattern": "top-position-timer-speedo-bottom-corner-controls",
+    "nav_pattern": "garage-or-stadium-3d-hub-bottom-right-race",
+    "button_style": "slanted-parallelogram-neon-accent",
+    "typography": "italic-condensed-monospace-timers",
+    "monetization_ui": "blueprint-packs-season-pass-fuel-timer",
+    "dominant_colors": [
+      "#867b66",
+      "#2d3128",
+      "#655744",
+      "#eae6dc"
+    ],
+    "key_takeaway": "Clean motorsport telemetry HUD: crisp minimal top-left position/lap/time, subtle translucent mirror/speedo, zero clutter over track.",
+    "screenshots": [],
+    "rating": 4.33,
+    "screens": []
+  },
+  {
+    "slug": "mario-kart-tour",
+    "name": "Mario Kart Tour",
+    "developer": "Nintendo Co., Ltd.",
+    "genre": "racing-sports",
+    "orientation": "portrait",
+    "tone": "dark",
+    "art_style": "sleek-high-speed-skewed",
+    "hud_pattern": "top-position-timer-speedo-bottom-corner-controls",
+    "nav_pattern": "garage-or-stadium-3d-hub-bottom-right-race",
+    "button_style": "slanted-parallelogram-neon-accent",
+    "typography": "italic-condensed-monospace-timers",
+    "monetization_ui": "blueprint-packs-season-pass-fuel-timer",
+    "dominant_colors": [
+      "#155697",
+      "#020f22",
+      "#0f7cc8",
+      "#162037"
+    ],
+    "key_takeaway": "Rare portrait racing UI: top-left item slots, top-right giant rank numeral (1st), swipe-anywhere steering, clear vibrant Mario bevel buttons.",
+    "screenshots": [
+      "screenshots/mario-kart-tour/menu__add-friend-menu.jpg",
+      "screenshots/mario-kart-tour/shop__store-item-ticket-detail.jpg",
+      "screenshots/mario-kart-tour/hud__level-selection.jpg",
+      "screenshots/mario-kart-tour/upgrade__driver-skill-detail.jpg",
+      "screenshots/mario-kart-tour/modal__dialogue.jpg",
+      "screenshots/mario-kart-tour/settings__settings.jpg"
+    ],
+    "rating": 4.7,
+    "screens": [
+      {
+        "type": "menu",
+        "label": "add friend menu",
+        "path": "screenshots/mario-kart-tour/menu__add-friend-menu.jpg",
+        "orientation": "portrait",
+        "width": 256,
+        "height": 540
+      },
+      {
+        "type": "shop",
+        "label": "store item ticket detail",
+        "path": "screenshots/mario-kart-tour/shop__store-item-ticket-detail.jpg",
+        "orientation": "portrait",
+        "width": 276,
+        "height": 540
+      },
+      {
+        "type": "hud",
+        "label": "level selection",
+        "path": "screenshots/mario-kart-tour/hud__level-selection.jpg",
+        "orientation": "portrait",
+        "width": 284,
+        "height": 540
+      },
+      {
+        "type": "upgrade",
+        "label": "driver skill detail",
+        "path": "screenshots/mario-kart-tour/upgrade__driver-skill-detail.jpg",
+        "orientation": "portrait",
+        "width": 276,
+        "height": 540
+      },
+      {
+        "type": "modal",
+        "label": "dialogue",
+        "path": "screenshots/mario-kart-tour/modal__dialogue.jpg",
+        "orientation": "portrait",
+        "width": 270,
+        "height": 540
+      },
+      {
+        "type": "settings",
+        "label": "settings",
+        "path": "screenshots/mario-kart-tour/settings__settings.jpg",
+        "orientation": "portrait",
+        "width": 276,
+        "height": 540
+      }
+    ]
+  },
+  {
+    "slug": "fc-mobile",
+    "name": "EA SPORTS FC Soccer Mobile 27",
+    "developer": "Electronic Arts",
+    "genre": "racing-sports",
+    "orientation": "landscape",
+    "tone": "dark",
+    "art_style": "sleek-high-speed-skewed",
+    "hud_pattern": "top-position-timer-speedo-bottom-corner-controls",
+    "nav_pattern": "garage-or-stadium-3d-hub-bottom-right-race",
+    "button_style": "slanted-parallelogram-neon-accent",
+    "typography": "italic-condensed-monospace-timers",
+    "monetization_ui": "blueprint-packs-season-pass-fuel-timer",
+    "dominant_colors": [
+      "#577a27",
+      "#32292f",
+      "#55584e",
+      "#90ad5c"
+    ],
+    "key_takeaway": "Broadcast sports UI: top-left live scoreboard pill, bottom-left floating joystick, bottom-right Pass/Through/Shoot/Sprint circular action cluster.",
+    "screenshots": [],
+    "rating": 4.69,
+    "screens": []
+  },
+  {
+    "slug": "golf-clash",
+    "name": "Golf Clash",
+    "developer": "",
+    "genre": "racing-sports",
+    "orientation": "portrait",
+    "tone": "balanced",
+    "art_style": "sleek-high-speed-skewed",
+    "hud_pattern": "top-position-timer-speedo-bottom-corner-controls",
+    "nav_pattern": "garage-or-stadium-3d-hub-bottom-right-race",
+    "button_style": "slanted-parallelogram-neon-accent",
+    "typography": "italic-condensed-monospace-timers",
+    "monetization_ui": "blueprint-packs-season-pass-fuel-timer",
+    "dominant_colors": [],
+    "key_takeaway": "Precision portrait sports HUD: top-right wind compass ring, bottom-center pull-back accuracy needle, clean club & spin selector buttons.",
+    "screenshots": [],
+    "rating": 0,
+    "screens": []
+  },
+  {
+    "slug": "roblox",
+    "name": "Roblox",
+    "developer": "Roblox Corporation",
+    "genre": "sandbox-indie",
+    "orientation": "portrait",
+    "tone": "dark",
+    "art_style": "minimal-diegetic-or-pixel-clean",
+    "hud_pattern": "minimal-hotbar-or-zero-hud-diegetic",
+    "nav_pattern": "clean-title-overlay-or-grid-discovery",
+    "button_style": "flat-minimal-or-pixel-framed",
+    "typography": "thematic-clean-legible",
+    "monetization_ui": "premium-no-iap-or-avatar-catalog",
+    "dominant_colors": [
+      "#212025",
+      "#16151a",
+      "#121116",
+      "#787888"
+    ],
+    "key_takeaway": "Platform discovery UI: clean dark-mode card grid with game thumbnails & player counts, standardized minimal top-left Roblox menu + chat icons in-game.",
+    "screenshots": [],
+    "rating": 4.51,
+    "screens": []
+  },
+  {
+    "slug": "minecraft",
+    "name": "Minecraft",
+    "developer": "",
+    "genre": "sandbox-indie",
+    "orientation": "landscape",
+    "tone": "balanced",
+    "art_style": "minimal-diegetic-or-pixel-clean",
+    "hud_pattern": "minimal-hotbar-or-zero-hud-diegetic",
+    "nav_pattern": "clean-title-overlay-or-grid-discovery",
+    "button_style": "flat-minimal-or-pixel-framed",
+    "typography": "thematic-clean-legible",
+    "monetization_ui": "premium-no-iap-or-avatar-catalog",
+    "dominant_colors": [],
+    "key_takeaway": "Iconic utilitarian block HUD: bottom-center 9-slot hotbar with XP bar + hearts/hunger above, translucent touch d-pad & jump/action buttons.",
+    "screenshots": [],
+    "rating": 0,
+    "screens": []
+  },
+  {
+    "slug": "terraria",
+    "name": "Terraria",
+    "developer": "505 Games (US), Inc.",
+    "genre": "sandbox-indie",
+    "orientation": "landscape",
+    "tone": "dark",
+    "art_style": "minimal-diegetic-or-pixel-clean",
+    "hud_pattern": "minimal-hotbar-or-zero-hud-diegetic",
+    "nav_pattern": "clean-title-overlay-or-grid-discovery",
+    "button_style": "flat-minimal-or-pixel-framed",
+    "typography": "thematic-clean-legible",
+    "monetization_ui": "premium-no-iap-or-avatar-catalog",
+    "dominant_colors": [
+      "#060708",
+      "#1d1118",
+      "#212431",
+      "#303c49"
+    ],
+    "key_takeaway": "Customizable dual-stick pixel HUD: top-left 10-slot hotbar, top-right hearts/mana/minimap, translucent bottom-left/right action pads.",
+    "screenshots": [],
+    "rating": 4.46,
+    "screens": []
+  },
+  {
+    "slug": "altos-odyssey",
+    "name": "Altos Odyssey",
+    "developer": "",
+    "genre": "sandbox-indie",
+    "orientation": "landscape",
+    "tone": "balanced",
+    "art_style": "minimal-diegetic-or-pixel-clean",
+    "hud_pattern": "minimal-hotbar-or-zero-hud-diegetic",
+    "nav_pattern": "clean-title-overlay-or-grid-discovery",
+    "button_style": "flat-minimal-or-pixel-framed",
+    "typography": "thematic-clean-legible",
+    "monetization_ui": "premium-no-iap-or-avatar-catalog",
+    "dominant_colors": [],
+    "key_takeaway": "Zen minimalist UI: ultra-clean thin sans typography, translucent top-right score/distance, fades out completely during flow state.",
+    "screenshots": [],
+    "rating": 0,
+    "screens": []
+  },
+  {
+    "slug": "badland",
+    "name": "Badland",
+    "developer": "",
+    "genre": "sandbox-indie",
+    "orientation": "landscape",
+    "tone": "balanced",
+    "art_style": "minimal-diegetic-or-pixel-clean",
+    "hud_pattern": "minimal-hotbar-or-zero-hud-diegetic",
+    "nav_pattern": "clean-title-overlay-or-grid-discovery",
+    "button_style": "flat-minimal-or-pixel-framed",
+    "typography": "thematic-clean-legible",
+    "monetization_ui": "premium-no-iap-or-avatar-catalog",
+    "dominant_colors": [],
+    "key_takeaway": "Diegetic atmospheric UI: virtually zero HUD during gameplay; clean silhouette icons and subtle pause button top-right.",
+    "screenshots": [],
+    "rating": 0,
+    "screens": []
+  },
+  {
+    "slug": "limbo",
+    "name": "Limbo",
+    "developer": "",
+    "genre": "sandbox-indie",
+    "orientation": "landscape",
+    "tone": "balanced",
+    "art_style": "minimal-diegetic-or-pixel-clean",
+    "hud_pattern": "minimal-hotbar-or-zero-hud-diegetic",
+    "nav_pattern": "clean-title-overlay-or-grid-discovery",
+    "button_style": "flat-minimal-or-pixel-framed",
+    "typography": "thematic-clean-legible",
+    "monetization_ui": "premium-no-iap-or-avatar-catalog",
+    "dominant_colors": [],
+    "key_takeaway": "Pure zero-HUD immersion: no persistent on-screen icons; invisible left/right touch zones and subtle menu overlay only on pause.",
+    "screenshots": [],
+    "rating": 0,
+    "screens": []
+  },
+  {
+    "slug": "magic-tiles-3",
+    "name": "Magic Tiles 3",
+    "developer": "",
+    "genre": "rhythm-word",
+    "orientation": "portrait",
+    "tone": "balanced",
+    "art_style": "clean-focused-high-contrast",
+    "hud_pattern": "top-score-combo-progress-clean-playfield",
+    "nav_pattern": "song-or-level-carousel-big-play-cta",
+    "button_style": "soft-rounded-glow-or-wood-tile",
+    "typography": "clean-geometric-large-combo-numbers",
+    "monetization_ui": "hint-coins-song-unlock-vip-no-ads",
+    "dominant_colors": [],
+    "key_takeaway": "Ultra-clean 4-lane rhythm playfield: giant bold top-center score + combo multiplier, subtle 3-star progress bar, zero mid-screen clutter.",
+    "screenshots": [],
+    "rating": 0,
+    "screens": []
+  },
+  {
+    "slug": "cytus-ii",
+    "name": "Cytus Ii",
+    "developer": "",
+    "genre": "rhythm-word",
+    "orientation": "landscape",
+    "tone": "balanced",
+    "art_style": "clean-focused-high-contrast",
+    "hud_pattern": "top-score-combo-progress-clean-playfield",
+    "nav_pattern": "song-or-level-carousel-big-play-cta",
+    "button_style": "soft-rounded-glow-or-wood-tile",
+    "typography": "clean-geometric-large-combo-numbers",
+    "monetization_ui": "hint-coins-song-unlock-vip-no-ads",
+    "dominant_colors": [],
+    "key_takeaway": "Futuristic neon scanline rhythm UI: sleek monochrome/cyan typography, clean top score/accuracy bar, bold graphic novel song-select covers.",
+    "screenshots": [],
+    "rating": 0,
+    "screens": []
+  },
+  {
+    "slug": "wordscapes",
+    "name": "Wordscapes",
+    "developer": "",
+    "genre": "rhythm-word",
+    "orientation": "portrait",
+    "tone": "balanced",
+    "art_style": "clean-focused-high-contrast",
+    "hud_pattern": "top-score-combo-progress-clean-playfield",
+    "nav_pattern": "song-or-level-carousel-big-play-cta",
+    "button_style": "soft-rounded-glow-or-wood-tile",
+    "typography": "clean-geometric-large-combo-numbers",
+    "monetization_ui": "hint-coins-song-unlock-vip-no-ads",
+    "dominant_colors": [],
+    "key_takeaway": "Calming nature-photo backdrop: crisp letter-tile crossword grid top half, circular swipe letter wheel bottom half (prime thumb zone), side hint/shuffle pills.",
+    "screenshots": [],
+    "rating": 0,
+    "screens": []
+  },
+  {
+    "slug": "brain-out",
+    "name": "Brain Out",
+    "developer": "",
+    "genre": "rhythm-word",
+    "orientation": "portrait",
+    "tone": "balanced",
+    "art_style": "clean-focused-high-contrast",
+    "hud_pattern": "top-score-combo-progress-clean-playfield",
+    "nav_pattern": "song-or-level-carousel-big-play-cta",
+    "button_style": "soft-rounded-glow-or-wood-tile",
+    "typography": "clean-geometric-large-combo-numbers",
+    "monetization_ui": "hint-coins-song-unlock-vip-no-ads",
+    "dominant_colors": [],
+    "key_takeaway": "Playful whiteboard-sketch UI: clean white canvas, bold question header top, compact bottom hint/skip/restart icon bar.",
+    "screenshots": [],
+    "rating": 0,
+    "screens": []
+  },
+  {
+    "slug": "ball-x-pit",
+    "name": "Ball x Pit",
+    "developer": "devolver-digital",
+    "genre": "arcade",
+    "orientation": "landscape",
+    "tone": "dark",
+    "art_style": "medieval",
+    "hud_pattern": "real-ui-captures (hud, upgrade)",
+    "nav_pattern": "mobile-lobby-and-menus",
+    "button_style": "mobile-touch-tactile",
+    "typography": "mobile-legible-hierarchy",
+    "monetization_ui": "mobile-shop-and-rewards",
+    "dominant_colors": [
+      "#241d1a",
+      "#2f2c1f",
+      "#121017",
+      "#3d3827"
+    ],
+    "key_takeaway": "Real full-screen mobile UI captures from Interface In Game covering: hud, upgrade.",
+    "screenshots": [
+      "screenshots/ball-x-pit/hud__hud.jpg",
+      "screenshots/ball-x-pit/upgrade__building.jpg",
+      "screenshots/ball-x-pit/upgrade__character.jpg",
+      "screenshots/ball-x-pit/upgrade__character-selection.jpg",
+      "screenshots/ball-x-pit/upgrade__characteristics.jpg",
+      "screenshots/ball-x-pit/hud__level-complete.jpg"
+    ],
+    "screens": [
+      {
+        "type": "hud",
+        "label": "hud",
+        "path": "screenshots/ball-x-pit/hud__hud.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "upgrade",
+        "label": "building",
+        "path": "screenshots/ball-x-pit/upgrade__building.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "upgrade",
+        "label": "character",
+        "path": "screenshots/ball-x-pit/upgrade__character.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "upgrade",
+        "label": "character selection",
+        "path": "screenshots/ball-x-pit/upgrade__character-selection.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "upgrade",
+        "label": "characteristics",
+        "path": "screenshots/ball-x-pit/upgrade__characteristics.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "hud",
+        "label": "level complete",
+        "path": "screenshots/ball-x-pit/hud__level-complete.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      }
+    ],
+    "rating": 0
+  },
+  {
+    "slug": "battlelands-royale",
+    "name": "Battlelands Royale",
+    "developer": "futureplay",
+    "genre": "arcade",
+    "orientation": "landscape",
+    "tone": "balanced",
+    "art_style": "cartoon, modern",
+    "hud_pattern": "real-ui-captures (hud, shop)",
+    "nav_pattern": "mobile-lobby-and-menus",
+    "button_style": "mobile-touch-tactile",
+    "typography": "mobile-legible-hierarchy",
+    "monetization_ui": "mobile-shop-and-rewards",
+    "dominant_colors": [
+      "#005baa",
+      "#91aa83",
+      "#1d73ad",
+      "#00519b"
+    ],
+    "key_takeaway": "Real full-screen mobile UI captures from Interface In Game covering: hud, shop.",
+    "screenshots": [
+      "screenshots/battlelands-royale/shop__battle-pass.jpg",
+      "screenshots/battlelands-royale/hud__bandages.jpg",
+      "screenshots/battlelands-royale/shop__battle-shop.jpg",
+      "screenshots/battlelands-royale/hud__battle.jpg",
+      "screenshots/battlelands-royale/hud__battle-events.jpg",
+      "screenshots/battlelands-royale/hud__battle-missions.jpg"
+    ],
+    "screens": [
+      {
+        "type": "shop",
+        "label": "battle pass",
+        "path": "screenshots/battlelands-royale/shop__battle-pass.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "hud",
+        "label": "bandages",
+        "path": "screenshots/battlelands-royale/hud__bandages.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "shop",
+        "label": "battle shop",
+        "path": "screenshots/battlelands-royale/shop__battle-shop.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "hud",
+        "label": "battle",
+        "path": "screenshots/battlelands-royale/hud__battle.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "hud",
+        "label": "battle events",
+        "path": "screenshots/battlelands-royale/hud__battle-events.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "hud",
+        "label": "battle missions",
+        "path": "screenshots/battlelands-royale/hud__battle-missions.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      }
+    ],
+    "rating": 0
+  },
+  {
+    "slug": "business-tour",
+    "name": "Business Tour",
+    "developer": "8floor",
+    "genre": "strategy-td",
+    "orientation": "landscape",
+    "tone": "dark",
+    "art_style": "cartoon",
+    "hud_pattern": "real-ui-captures (menu, modal, other, settings, shop)",
+    "nav_pattern": "mobile-lobby-and-menus",
+    "button_style": "mobile-touch-tactile",
+    "typography": "mobile-legible-hierarchy",
+    "monetization_ui": "mobile-shop-and-rewards",
+    "dominant_colors": [
+      "#2c5a79",
+      "#2b4558",
+      "#7496a5",
+      "#1f3d4f"
+    ],
+    "key_takeaway": "Real full-screen mobile UI captures from Interface In Game covering: menu, modal, other, settings, shop.",
+    "screenshots": [
+      "screenshots/business-tour/menu__in-game-menu.jpg",
+      "screenshots/business-tour/shop__chip-store.jpg",
+      "screenshots/business-tour/modal__daily-tasks.jpg",
+      "screenshots/business-tour/settings__options.jpg",
+      "screenshots/business-tour/menu__main-menu.jpg",
+      "screenshots/business-tour/other__credits.jpg"
+    ],
+    "screens": [
+      {
+        "type": "menu",
+        "label": "in game menu",
+        "path": "screenshots/business-tour/menu__in-game-menu.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "shop",
+        "label": "chip store",
+        "path": "screenshots/business-tour/shop__chip-store.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "modal",
+        "label": "daily tasks",
+        "path": "screenshots/business-tour/modal__daily-tasks.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "settings",
+        "label": "options",
+        "path": "screenshots/business-tour/settings__options.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "menu",
+        "label": "main menu",
+        "path": "screenshots/business-tour/menu__main-menu.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "other",
+        "label": "credits",
+        "path": "screenshots/business-tour/other__credits.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      }
+    ],
+    "rating": 0
+  },
+  {
+    "slug": "dota-underlords-mobile",
+    "name": "Dota Underlords Mobile",
+    "developer": "valve-software",
+    "genre": "strategy-td",
+    "orientation": "landscape",
+    "tone": "balanced",
+    "art_style": "fantasy",
+    "hud_pattern": "real-ui-captures (hud, modal, shop, upgrade)",
+    "nav_pattern": "mobile-lobby-and-menus",
+    "button_style": "mobile-touch-tactile",
+    "typography": "mobile-legible-hierarchy",
+    "monetization_ui": "mobile-shop-and-rewards",
+    "dominant_colors": [
+      "#6f6572",
+      "#807889",
+      "#45393d",
+      "#958b95"
+    ],
+    "key_takeaway": "Real full-screen mobile UI captures from Interface In Game covering: hud, modal, shop, upgrade.",
+    "screenshots": [
+      "screenshots/dota-underlords-mobile/shop__battle-pass.jpg",
+      "screenshots/dota-underlords-mobile/hud__combat-round-2.jpg",
+      "screenshots/dota-underlords-mobile/upgrade__hero-stats.jpg",
+      "screenshots/dota-underlords-mobile/modal__dialogue.jpg",
+      "screenshots/dota-underlords-mobile/shop__battle-pass-introduction.jpg",
+      "screenshots/dota-underlords-mobile/upgrade__heroes-by-tier.jpg"
+    ],
+    "screens": [
+      {
+        "type": "shop",
+        "label": "battle pass",
+        "path": "screenshots/dota-underlords-mobile/shop__battle-pass.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "hud",
+        "label": "combat round 2",
+        "path": "screenshots/dota-underlords-mobile/hud__combat-round-2.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "upgrade",
+        "label": "hero stats",
+        "path": "screenshots/dota-underlords-mobile/upgrade__hero-stats.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "modal",
+        "label": "dialogue",
+        "path": "screenshots/dota-underlords-mobile/modal__dialogue.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "shop",
+        "label": "battle pass introduction",
+        "path": "screenshots/dota-underlords-mobile/shop__battle-pass-introduction.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "upgrade",
+        "label": "heroes by tier",
+        "path": "screenshots/dota-underlords-mobile/upgrade__heroes-by-tier.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      }
+    ],
+    "rating": 0
+  },
+  {
+    "slug": "dr-mario-world",
+    "name": "Dr. Mario World",
+    "developer": "nintendo",
+    "genre": "puzzle",
+    "orientation": "portrait",
+    "tone": "dark",
+    "art_style": "cartoon",
+    "hud_pattern": "real-ui-captures (hud, modal, settings, upgrade)",
+    "nav_pattern": "mobile-lobby-and-menus",
+    "button_style": "mobile-touch-tactile",
+    "typography": "mobile-legible-hierarchy",
+    "monetization_ui": "mobile-shop-and-rewards",
+    "dominant_colors": [
+      "#100c17",
+      "#394e82",
+      "#251940",
+      "#332c5f"
+    ],
+    "key_takeaway": "Real full-screen mobile UI captures from Interface In Game covering: hud, modal, settings, upgrade.",
+    "screenshots": [
+      "screenshots/dr-mario-world/hud__game-over.jpg",
+      "screenshots/dr-mario-world/upgrade__character-assistant-select.jpg",
+      "screenshots/dr-mario-world/modal__dialogue.jpg",
+      "screenshots/dr-mario-world/settings__versus-rankings.jpg",
+      "screenshots/dr-mario-world/upgrade__character-select.jpg",
+      "screenshots/dr-mario-world/upgrade__inventory-doc-box-items.jpg"
+    ],
+    "screens": [
+      {
+        "type": "hud",
+        "label": "game over",
+        "path": "screenshots/dr-mario-world/hud__game-over.jpg",
+        "orientation": "portrait",
+        "width": 318,
+        "height": 540
+      },
+      {
+        "type": "upgrade",
+        "label": "character assistant select",
+        "path": "screenshots/dr-mario-world/upgrade__character-assistant-select.jpg",
+        "orientation": "portrait",
+        "width": 320,
+        "height": 540
+      },
+      {
+        "type": "modal",
+        "label": "dialogue",
+        "path": "screenshots/dr-mario-world/modal__dialogue.jpg",
+        "orientation": "portrait",
+        "width": 316,
+        "height": 540
+      },
+      {
+        "type": "settings",
+        "label": "versus rankings",
+        "path": "screenshots/dr-mario-world/settings__versus-rankings.jpg",
+        "orientation": "portrait",
+        "width": 315,
+        "height": 540
+      },
+      {
+        "type": "upgrade",
+        "label": "character select",
+        "path": "screenshots/dr-mario-world/upgrade__character-select.jpg",
+        "orientation": "portrait",
+        "width": 318,
+        "height": 540
+      },
+      {
+        "type": "upgrade",
+        "label": "inventory doc box items",
+        "path": "screenshots/dr-mario-world/upgrade__inventory-doc-box-items.jpg",
+        "orientation": "portrait",
+        "width": 319,
+        "height": 540
+      }
+    ],
+    "rating": 0
+  },
+  {
+    "slug": "extraordinary-ones",
+    "name": "Extraordinary Ones",
+    "developer": "netease",
+    "genre": "strategy-td",
+    "orientation": "landscape",
+    "tone": "balanced",
+    "art_style": "cartoon, fantasy",
+    "hud_pattern": "real-ui-captures (hud, menu, modal, settings, shop, upgrade)",
+    "nav_pattern": "mobile-lobby-and-menus",
+    "button_style": "mobile-touch-tactile",
+    "typography": "mobile-legible-hierarchy",
+    "monetization_ui": "mobile-shop-and-rewards",
+    "dominant_colors": [
+      "#2c2a3d",
+      "#786a7d",
+      "#82a7cf",
+      "#bcb2c2"
+    ],
+    "key_takeaway": "Real full-screen mobile UI captures from Interface In Game covering: hud, menu, modal, settings, shop, upgrade.",
+    "screenshots": [
+      "screenshots/extraordinary-ones/menu__main-menu.jpg",
+      "screenshots/extraordinary-ones/shop__battle-pass.jpg",
+      "screenshots/extraordinary-ones/hud__battle.jpg",
+      "screenshots/extraordinary-ones/upgrade__buy-heroes.jpg",
+      "screenshots/extraordinary-ones/modal__admission-notice.jpg",
+      "screenshots/extraordinary-ones/settings__tutorial-map.jpg"
+    ],
+    "screens": [
+      {
+        "type": "menu",
+        "label": "main menu",
+        "path": "screenshots/extraordinary-ones/menu__main-menu.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "shop",
+        "label": "battle pass",
+        "path": "screenshots/extraordinary-ones/shop__battle-pass.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "hud",
+        "label": "battle",
+        "path": "screenshots/extraordinary-ones/hud__battle.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "upgrade",
+        "label": "buy heroes",
+        "path": "screenshots/extraordinary-ones/upgrade__buy-heroes.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "modal",
+        "label": "admission notice",
+        "path": "screenshots/extraordinary-ones/modal__admission-notice.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "settings",
+        "label": "tutorial map",
+        "path": "screenshots/extraordinary-ones/settings__tutorial-map.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      }
+    ],
+    "rating": 0
+  },
+  {
+    "slug": "felix-the-reaper",
+    "name": "Felix the Reaper",
+    "developer": "daedalic-entertainment",
+    "genre": "arcade",
+    "orientation": "landscape",
+    "tone": "light",
+    "art_style": "cartoon",
+    "hud_pattern": "real-ui-captures (hud, modal, settings)",
+    "nav_pattern": "mobile-lobby-and-menus",
+    "button_style": "mobile-touch-tactile",
+    "typography": "mobile-legible-hierarchy",
+    "monetization_ui": "mobile-shop-and-rewards",
+    "dominant_colors": [
+      "#ccc8bb",
+      "#c7beae",
+      "#a49380",
+      "#cbc6b9"
+    ],
+    "key_takeaway": "Real full-screen mobile UI captures from Interface In Game covering: hud, modal, settings.",
+    "screenshots": [
+      "screenshots/felix-the-reaper/hud__level-selection.jpg",
+      "screenshots/felix-the-reaper/modal__achievements.jpg",
+      "screenshots/felix-the-reaper/settings__settings.jpg",
+      "screenshots/felix-the-reaper/hud__settings-in-game.jpg",
+      "screenshots/felix-the-reaper/hud__single-level.jpg",
+      "screenshots/felix-the-reaper/hud__start-game.jpg"
+    ],
+    "screens": [
+      {
+        "type": "hud",
+        "label": "level selection",
+        "path": "screenshots/felix-the-reaper/hud__level-selection.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "modal",
+        "label": "achievements",
+        "path": "screenshots/felix-the-reaper/modal__achievements.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "settings",
+        "label": "settings",
+        "path": "screenshots/felix-the-reaper/settings__settings.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "hud",
+        "label": "settings in game",
+        "path": "screenshots/felix-the-reaper/hud__settings-in-game.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "hud",
+        "label": "single level",
+        "path": "screenshots/felix-the-reaper/hud__single-level.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "hud",
+        "label": "start game",
+        "path": "screenshots/felix-the-reaper/hud__start-game.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      }
+    ],
+    "rating": 0
+  },
+  {
+    "slug": "florence",
+    "name": "Florence",
+    "developer": "mountains",
+    "genre": "arcade",
+    "orientation": "portrait",
+    "tone": "light",
+    "art_style": "cartoon",
+    "hud_pattern": "real-ui-captures (menu, modal, settings)",
+    "nav_pattern": "mobile-lobby-and-menus",
+    "button_style": "mobile-touch-tactile",
+    "typography": "mobile-legible-hierarchy",
+    "monetization_ui": "mobile-shop-and-rewards",
+    "dominant_colors": [
+      "#fcfbf6",
+      "#fefcf8",
+      "#e1da6a",
+      "#666066"
+    ],
+    "key_takeaway": "Real full-screen mobile UI captures from Interface In Game covering: menu, modal, settings.",
+    "screenshots": [
+      "screenshots/florence/menu__about-us-menu.jpg",
+      "screenshots/florence/modal__dialogue-progression.jpg",
+      "screenshots/florence/settings__map-with-expanded-polaroid.jpg",
+      "screenshots/florence/menu__exit-game-menu.jpg",
+      "screenshots/florence/menu__level-start-screen.jpg",
+      "screenshots/florence/menu__start-menu.jpg"
+    ],
+    "screens": [
+      {
+        "type": "menu",
+        "label": "about us menu",
+        "path": "screenshots/florence/menu__about-us-menu.jpg",
+        "orientation": "portrait",
+        "width": 319,
+        "height": 540
+      },
+      {
+        "type": "modal",
+        "label": "dialogue progression",
+        "path": "screenshots/florence/modal__dialogue-progression.jpg",
+        "orientation": "portrait",
+        "width": 318,
+        "height": 540
+      },
+      {
+        "type": "settings",
+        "label": "map with expanded polaroid",
+        "path": "screenshots/florence/settings__map-with-expanded-polaroid.jpg",
+        "orientation": "portrait",
+        "width": 318,
+        "height": 540
+      },
+      {
+        "type": "menu",
+        "label": "exit game menu",
+        "path": "screenshots/florence/menu__exit-game-menu.jpg",
+        "orientation": "portrait",
+        "width": 317,
+        "height": 540
+      },
+      {
+        "type": "menu",
+        "label": "level start screen",
+        "path": "screenshots/florence/menu__level-start-screen.jpg",
+        "orientation": "portrait",
+        "width": 317,
+        "height": 540
+      },
+      {
+        "type": "menu",
+        "label": "start menu",
+        "path": "screenshots/florence/menu__start-menu.jpg",
+        "orientation": "portrait",
+        "width": 320,
+        "height": 540
+      }
+    ],
+    "rating": 0
+  },
+  {
+    "slug": "hidden-folks",
+    "name": "Hidden Folks",
+    "developer": "adriaan-de-jongh",
+    "genre": "puzzle",
+    "orientation": "landscape",
+    "tone": "light",
+    "art_style": "cartoon",
+    "hud_pattern": "real-ui-captures (hud, menu, other, settings)",
+    "nav_pattern": "mobile-lobby-and-menus",
+    "button_style": "mobile-touch-tactile",
+    "typography": "mobile-legible-hierarchy",
+    "monetization_ui": "mobile-shop-and-rewards",
+    "dominant_colors": [
+      "#ffffff",
+      "#f2f2f2",
+      "#e9e9e9",
+      "#f9f9f9"
+    ],
+    "key_takeaway": "Real full-screen mobile UI captures from Interface In Game covering: hud, menu, other, settings.",
+    "screenshots": [
+      "screenshots/hidden-folks/menu__main-menu.jpg",
+      "screenshots/hidden-folks/hud__level-purchase.jpg",
+      "screenshots/hidden-folks/settings__settings.jpg",
+      "screenshots/hidden-folks/other__find-targets.jpg",
+      "screenshots/hidden-folks/other__found-target.jpg",
+      "screenshots/hidden-folks/other__language.jpg"
+    ],
+    "screens": [
+      {
+        "type": "menu",
+        "label": "main menu",
+        "path": "screenshots/hidden-folks/menu__main-menu.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "hud",
+        "label": "level purchase",
+        "path": "screenshots/hidden-folks/hud__level-purchase.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "settings",
+        "label": "settings",
+        "path": "screenshots/hidden-folks/settings__settings.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "other",
+        "label": "find targets",
+        "path": "screenshots/hidden-folks/other__find-targets.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "other",
+        "label": "found target",
+        "path": "screenshots/hidden-folks/other__found-target.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "other",
+        "label": "language",
+        "path": "screenshots/hidden-folks/other__language.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      }
+    ],
+    "rating": 0
+  },
+  {
+    "slug": "honkai-impact-3rd",
+    "name": "Honkai Impact 3rd",
+    "developer": "mihoyo",
+    "genre": "arcade",
+    "orientation": "landscape",
+    "tone": "balanced",
+    "art_style": "cartoon, sci-fi",
+    "hud_pattern": "real-ui-captures (hud, menu, modal, settings, shop, upgrade)",
+    "nav_pattern": "mobile-lobby-and-menus",
+    "button_style": "mobile-touch-tactile",
+    "typography": "mobile-legible-hierarchy",
+    "monetization_ui": "mobile-shop-and-rewards",
+    "dominant_colors": [
+      "#8a7488",
+      "#2c2d43",
+      "#b2b5ba",
+      "#695973"
+    ],
+    "key_takeaway": "Real full-screen mobile UI captures from Interface In Game covering: hud, menu, modal, settings, shop, upgrade.",
+    "screenshots": [
+      "screenshots/honkai-impact-3rd/menu__main-menu.jpg",
+      "screenshots/honkai-impact-3rd/shop__daily-shop.jpg",
+      "screenshots/honkai-impact-3rd/hud__enter-the-game.jpg",
+      "screenshots/honkai-impact-3rd/upgrade__character-weapons.jpg",
+      "screenshots/honkai-impact-3rd/modal__challenge-rewards-2.jpg",
+      "screenshots/honkai-impact-3rd/settings__other-settings.jpg"
+    ],
+    "screens": [
+      {
+        "type": "menu",
+        "label": "main menu",
+        "path": "screenshots/honkai-impact-3rd/menu__main-menu.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "shop",
+        "label": "daily shop",
+        "path": "screenshots/honkai-impact-3rd/shop__daily-shop.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "hud",
+        "label": "enter the game",
+        "path": "screenshots/honkai-impact-3rd/hud__enter-the-game.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "upgrade",
+        "label": "character weapons",
+        "path": "screenshots/honkai-impact-3rd/upgrade__character-weapons.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "modal",
+        "label": "challenge rewards 2",
+        "path": "screenshots/honkai-impact-3rd/modal__challenge-rewards-2.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "settings",
+        "label": "other settings",
+        "path": "screenshots/honkai-impact-3rd/settings__other-settings.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      }
+    ],
+    "rating": 0
+  },
+  {
+    "slug": "im-ping-pong-king",
+    "name": "I’m Ping Pong King :)",
+    "developer": "orangenose-studio",
+    "genre": "racing-sports",
+    "orientation": "portrait",
+    "tone": "light",
+    "art_style": "cartoon",
+    "hud_pattern": "real-ui-captures (hud, menu, modal)",
+    "nav_pattern": "mobile-lobby-and-menus",
+    "button_style": "mobile-touch-tactile",
+    "typography": "mobile-legible-hierarchy",
+    "monetization_ui": "mobile-shop-and-rewards",
+    "dominant_colors": [
+      "#ffcb39",
+      "#a68c41",
+      "#fdcb3a",
+      "#f8e19c"
+    ],
+    "key_takeaway": "Real full-screen mobile UI captures from Interface In Game covering: hud, menu, modal.",
+    "screenshots": [
+      "screenshots/im-ping-pong-king/menu__sidemenu.jpg",
+      "screenshots/im-ping-pong-king/hud__game-objective.jpg",
+      "screenshots/im-ping-pong-king/modal__defeated-opponent.jpg",
+      "screenshots/im-ping-pong-king/menu__start-screen.jpg",
+      "screenshots/im-ping-pong-king/hud__how-to-play.jpg",
+      "screenshots/im-ping-pong-king/hud__lose-match.jpg"
+    ],
+    "screens": [
+      {
+        "type": "menu",
+        "label": "sidemenu",
+        "path": "screenshots/im-ping-pong-king/menu__sidemenu.jpg",
+        "orientation": "portrait",
+        "width": 305,
+        "height": 540
+      },
+      {
+        "type": "hud",
+        "label": "game objective",
+        "path": "screenshots/im-ping-pong-king/hud__game-objective.jpg",
+        "orientation": "portrait",
+        "width": 305,
+        "height": 540
+      },
+      {
+        "type": "modal",
+        "label": "defeated opponent",
+        "path": "screenshots/im-ping-pong-king/modal__defeated-opponent.jpg",
+        "orientation": "portrait",
+        "width": 305,
+        "height": 540
+      },
+      {
+        "type": "menu",
+        "label": "start screen",
+        "path": "screenshots/im-ping-pong-king/menu__start-screen.jpg",
+        "orientation": "portrait",
+        "width": 305,
+        "height": 540
+      },
+      {
+        "type": "hud",
+        "label": "how to play",
+        "path": "screenshots/im-ping-pong-king/hud__how-to-play.jpg",
+        "orientation": "portrait",
+        "width": 305,
+        "height": 540
+      },
+      {
+        "type": "hud",
+        "label": "lose match",
+        "path": "screenshots/im-ping-pong-king/hud__lose-match.jpg",
+        "orientation": "portrait",
+        "width": 304,
+        "height": 540
+      }
+    ],
+    "rating": 0
+  },
+  {
+    "slug": "kartrider-rush",
+    "name": "KartRider Rush+",
+    "developer": "nexon",
+    "genre": "racing-sports",
+    "orientation": "landscape",
+    "tone": "balanced",
+    "art_style": "cartoon, sci-fi",
+    "hud_pattern": "real-ui-captures (hud, menu, modal, upgrade)",
+    "nav_pattern": "mobile-lobby-and-menus",
+    "button_style": "mobile-touch-tactile",
+    "typography": "mobile-legible-hierarchy",
+    "monetization_ui": "mobile-shop-and-rewards",
+    "dominant_colors": [
+      "#3f5571",
+      "#78aad8",
+      "#916e78",
+      "#cda493"
+    ],
+    "key_takeaway": "Real full-screen mobile UI captures from Interface In Game covering: hud, menu, modal, upgrade.",
+    "screenshots": [
+      "screenshots/kartrider-rush/menu__main-menu.jpg",
+      "screenshots/kartrider-rush/hud__race-rank.jpg",
+      "screenshots/kartrider-rush/upgrade__create-character.jpg",
+      "screenshots/kartrider-rush/modal__apprentice-quest.jpg",
+      "screenshots/kartrider-rush/hud__racer-list.jpg",
+      "screenshots/kartrider-rush/hud__select-level.jpg"
+    ],
+    "screens": [
+      {
+        "type": "menu",
+        "label": "main menu",
+        "path": "screenshots/kartrider-rush/menu__main-menu.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "hud",
+        "label": "race rank",
+        "path": "screenshots/kartrider-rush/hud__race-rank.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "upgrade",
+        "label": "create character",
+        "path": "screenshots/kartrider-rush/upgrade__create-character.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "modal",
+        "label": "apprentice quest",
+        "path": "screenshots/kartrider-rush/modal__apprentice-quest.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "hud",
+        "label": "racer list",
+        "path": "screenshots/kartrider-rush/hud__racer-list.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "hud",
+        "label": "select level",
+        "path": "screenshots/kartrider-rush/hud__select-level.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      }
+    ],
+    "rating": 0
+  },
+  {
+    "slug": "knighthood",
+    "name": "Knighthood",
+    "developer": "king",
+    "genre": "arcade",
+    "orientation": "portrait",
+    "tone": "balanced",
+    "art_style": "medieval",
+    "hud_pattern": "real-ui-captures (hud, modal, settings, upgrade)",
+    "nav_pattern": "mobile-lobby-and-menus",
+    "button_style": "mobile-touch-tactile",
+    "typography": "mobile-legible-hierarchy",
+    "monetization_ui": "mobile-shop-and-rewards",
+    "dominant_colors": [
+      "#455d35",
+      "#7b7b86",
+      "#9c97ac",
+      "#78636d"
+    ],
+    "key_takeaway": "Real full-screen mobile UI captures from Interface In Game covering: hud, modal, settings, upgrade.",
+    "screenshots": [
+      "screenshots/knighthood/hud__battle.jpg",
+      "screenshots/knighthood/upgrade__choose-hero.jpg",
+      "screenshots/knighthood/modal__buy-chest.jpg",
+      "screenshots/knighthood/settings__fame-leaderboard.jpg",
+      "screenshots/knighthood/upgrade__heroes-2.jpg",
+      "screenshots/knighthood/upgrade__heroes.jpg"
+    ],
+    "screens": [
+      {
+        "type": "hud",
+        "label": "battle",
+        "path": "screenshots/knighthood/hud__battle.jpg",
+        "orientation": "portrait",
+        "width": 304,
+        "height": 540
+      },
+      {
+        "type": "upgrade",
+        "label": "choose hero",
+        "path": "screenshots/knighthood/upgrade__choose-hero.jpg",
+        "orientation": "portrait",
+        "width": 306,
+        "height": 540
+      },
+      {
+        "type": "modal",
+        "label": "buy chest",
+        "path": "screenshots/knighthood/modal__buy-chest.jpg",
+        "orientation": "portrait",
+        "width": 304,
+        "height": 540
+      },
+      {
+        "type": "settings",
+        "label": "fame leaderboard",
+        "path": "screenshots/knighthood/settings__fame-leaderboard.jpg",
+        "orientation": "portrait",
+        "width": 304,
+        "height": 540
+      },
+      {
+        "type": "upgrade",
+        "label": "heroes 2",
+        "path": "screenshots/knighthood/upgrade__heroes-2.jpg",
+        "orientation": "portrait",
+        "width": 304,
+        "height": 540
+      },
+      {
+        "type": "upgrade",
+        "label": "heroes",
+        "path": "screenshots/knighthood/upgrade__heroes.jpg",
+        "orientation": "portrait",
+        "width": 304,
+        "height": 540
+      }
+    ],
+    "rating": 0
+  },
+  {
+    "slug": "legends-of-runeterra-mobile",
+    "name": "Legends of Runeterra Mobile",
+    "developer": "riot-games",
+    "genre": "card-deckbuilder",
+    "orientation": "landscape",
+    "tone": "dark",
+    "art_style": "cartoon, fantasy",
+    "hud_pattern": "real-ui-captures (hud, menu, modal, shop, upgrade)",
+    "nav_pattern": "mobile-lobby-and-menus",
+    "button_style": "mobile-touch-tactile",
+    "typography": "mobile-legible-hierarchy",
+    "monetization_ui": "mobile-shop-and-rewards",
+    "dominant_colors": [
+      "#394942",
+      "#4b5c54",
+      "#252320",
+      "#5b7062"
+    ],
+    "key_takeaway": "Real full-screen mobile UI captures from Interface In Game covering: hud, menu, modal, shop, upgrade.",
+    "screenshots": [
+      "screenshots/legends-of-runeterra-mobile/menu__main-menu.jpg",
+      "screenshots/legends-of-runeterra-mobile/shop__store.jpg",
+      "screenshots/legends-of-runeterra-mobile/hud__game-rewards.jpg",
+      "screenshots/legends-of-runeterra-mobile/upgrade__card-back.jpg",
+      "screenshots/legends-of-runeterra-mobile/modal__rewards-4.jpg",
+      "screenshots/legends-of-runeterra-mobile/upgrade__card-information.jpg"
+    ],
+    "screens": [
+      {
+        "type": "menu",
+        "label": "main menu",
+        "path": "screenshots/legends-of-runeterra-mobile/menu__main-menu.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "shop",
+        "label": "store",
+        "path": "screenshots/legends-of-runeterra-mobile/shop__store.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "hud",
+        "label": "game rewards",
+        "path": "screenshots/legends-of-runeterra-mobile/hud__game-rewards.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "upgrade",
+        "label": "card back",
+        "path": "screenshots/legends-of-runeterra-mobile/upgrade__card-back.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "modal",
+        "label": "rewards 4",
+        "path": "screenshots/legends-of-runeterra-mobile/modal__rewards-4.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "upgrade",
+        "label": "card information",
+        "path": "screenshots/legends-of-runeterra-mobile/upgrade__card-information.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      }
+    ],
+    "rating": 0
+  },
+  {
+    "slug": "mini-metro",
+    "name": "Mini Metro",
+    "developer": "dinosaur-polo-club",
+    "genre": "puzzle",
+    "orientation": "landscape",
+    "tone": "light",
+    "art_style": "modern",
+    "hud_pattern": "real-ui-captures (hud, menu, settings)",
+    "nav_pattern": "mobile-lobby-and-menus",
+    "button_style": "mobile-touch-tactile",
+    "typography": "mobile-legible-hierarchy",
+    "monetization_ui": "mobile-shop-and-rewards",
+    "dominant_colors": [
+      "#e7e7e7",
+      "#e4e3df",
+      "#ecece7",
+      "#e9e9e8"
+    ],
+    "key_takeaway": "Real full-screen mobile UI captures from Interface In Game covering: hud, menu, settings.",
+    "screenshots": [
+      "screenshots/mini-metro/menu__difficulty-menu.jpg",
+      "screenshots/mini-metro/hud__game-over.jpg",
+      "screenshots/mini-metro/settings__settings.jpg",
+      "screenshots/mini-metro/menu__start-screen.jpg",
+      "screenshots/mini-metro/menu__start-screen-night-mode.jpg",
+      "screenshots/mini-metro/hud__game-replay.jpg"
+    ],
+    "screens": [
+      {
+        "type": "menu",
+        "label": "difficulty menu",
+        "path": "screenshots/mini-metro/menu__difficulty-menu.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "hud",
+        "label": "game over",
+        "path": "screenshots/mini-metro/hud__game-over.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "settings",
+        "label": "settings",
+        "path": "screenshots/mini-metro/settings__settings.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "menu",
+        "label": "start screen",
+        "path": "screenshots/mini-metro/menu__start-screen.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "menu",
+        "label": "start screen night mode",
+        "path": "screenshots/mini-metro/menu__start-screen-night-mode.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "hud",
+        "label": "game replay",
+        "path": "screenshots/mini-metro/hud__game-replay.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      }
+    ],
+    "rating": 0
+  },
+  {
+    "slug": "need-for-speed-no-limits",
+    "name": "Need for Speed: No Limits",
+    "developer": "electronic-arts",
+    "genre": "racing-sports",
+    "orientation": "landscape",
+    "tone": "dark",
+    "art_style": "modern",
+    "hud_pattern": "real-ui-captures (hud, modal, settings, shop, upgrade)",
+    "nav_pattern": "mobile-lobby-and-menus",
+    "button_style": "mobile-touch-tactile",
+    "typography": "mobile-legible-hierarchy",
+    "monetization_ui": "mobile-shop-and-rewards",
+    "dominant_colors": [
+      "#384149",
+      "#272b2d",
+      "#6c7874",
+      "#191f24"
+    ],
+    "key_takeaway": "Real full-screen mobile UI captures from Interface In Game covering: hud, modal, settings, shop, upgrade.",
+    "screenshots": [
+      "screenshots/need-for-speed-no-limits/shop__black-market.jpg",
+      "screenshots/need-for-speed-no-limits/hud__in-game.jpg",
+      "screenshots/need-for-speed-no-limits/upgrade__engine-upgrade-kit.jpg",
+      "screenshots/need-for-speed-no-limits/modal__daily-goals.jpg",
+      "screenshots/need-for-speed-no-limits/settings__map.jpg",
+      "screenshots/need-for-speed-no-limits/shop__store-gold.jpg"
+    ],
+    "screens": [
+      {
+        "type": "shop",
+        "label": "black market",
+        "path": "screenshots/need-for-speed-no-limits/shop__black-market.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "hud",
+        "label": "in game",
+        "path": "screenshots/need-for-speed-no-limits/hud__in-game.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "upgrade",
+        "label": "engine upgrade kit",
+        "path": "screenshots/need-for-speed-no-limits/upgrade__engine-upgrade-kit.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "modal",
+        "label": "daily goals",
+        "path": "screenshots/need-for-speed-no-limits/modal__daily-goals.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "settings",
+        "label": "map",
+        "path": "screenshots/need-for-speed-no-limits/settings__map.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "shop",
+        "label": "store gold",
+        "path": "screenshots/need-for-speed-no-limits/shop__store-gold.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      }
+    ],
+    "rating": 0
+  },
+  {
+    "slug": "rebel-racing",
+    "name": "Rebel Racing",
+    "developer": "hutch-games",
+    "genre": "racing-sports",
+    "orientation": "landscape",
+    "tone": "balanced",
+    "art_style": "modern",
+    "hud_pattern": "real-ui-captures (hud, menu, modal, shop, upgrade)",
+    "nav_pattern": "mobile-lobby-and-menus",
+    "button_style": "mobile-touch-tactile",
+    "typography": "mobile-legible-hierarchy",
+    "monetization_ui": "mobile-shop-and-rewards",
+    "dominant_colors": [
+      "#636470",
+      "#aab8af",
+      "#212732",
+      "#3b3c40"
+    ],
+    "key_takeaway": "Real full-screen mobile UI captures from Interface In Game covering: hud, menu, modal, shop, upgrade.",
+    "screenshots": [
+      "screenshots/rebel-racing/menu__lobby.jpg",
+      "screenshots/rebel-racing/shop__offer-chevrolet.jpg",
+      "screenshots/rebel-racing/hud__in-game.jpg",
+      "screenshots/rebel-racing/upgrade__gearbox-resources.jpg",
+      "screenshots/rebel-racing/modal__daily-rewards.jpg",
+      "screenshots/rebel-racing/shop__shop.jpg"
+    ],
+    "screens": [
+      {
+        "type": "menu",
+        "label": "lobby",
+        "path": "screenshots/rebel-racing/menu__lobby.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "shop",
+        "label": "offer chevrolet",
+        "path": "screenshots/rebel-racing/shop__offer-chevrolet.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "hud",
+        "label": "in game",
+        "path": "screenshots/rebel-racing/hud__in-game.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "upgrade",
+        "label": "gearbox resources",
+        "path": "screenshots/rebel-racing/upgrade__gearbox-resources.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "modal",
+        "label": "daily rewards",
+        "path": "screenshots/rebel-racing/modal__daily-rewards.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "shop",
+        "label": "shop",
+        "path": "screenshots/rebel-racing/shop__shop.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      }
+    ],
+    "rating": 0
+  },
+  {
+    "slug": "the-elder-scrolls-blades",
+    "name": "The Elder Scrolls: Blades",
+    "developer": "bethesda-softworks",
+    "genre": "rpg-gacha",
+    "orientation": "landscape",
+    "tone": "balanced",
+    "art_style": "fantasy, medieval",
+    "hud_pattern": "real-ui-captures (hud, menu, modal, settings, upgrade)",
+    "nav_pattern": "mobile-lobby-and-menus",
+    "button_style": "mobile-touch-tactile",
+    "typography": "mobile-legible-hierarchy",
+    "monetization_ui": "mobile-shop-and-rewards",
+    "dominant_colors": [
+      "#5e584d",
+      "#292621",
+      "#868172",
+      "#bbbaaa"
+    ],
+    "key_takeaway": "Real full-screen mobile UI captures from Interface In Game covering: hud, menu, modal, settings, upgrade.",
+    "screenshots": [
+      "screenshots/the-elder-scrolls-blades/menu__arena-lobby.jpg",
+      "screenshots/the-elder-scrolls-blades/hud__arena-avatar-selection.jpg",
+      "screenshots/the-elder-scrolls-blades/upgrade__skill-tree-detail.jpg",
+      "screenshots/the-elder-scrolls-blades/modal__dialogue.jpg",
+      "screenshots/the-elder-scrolls-blades/settings__settings-screen.jpg",
+      "screenshots/the-elder-scrolls-blades/menu__building-menu.jpg"
+    ],
+    "screens": [
+      {
+        "type": "menu",
+        "label": "arena lobby",
+        "path": "screenshots/the-elder-scrolls-blades/menu__arena-lobby.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "hud",
+        "label": "arena avatar selection",
+        "path": "screenshots/the-elder-scrolls-blades/hud__arena-avatar-selection.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "upgrade",
+        "label": "skill tree detail",
+        "path": "screenshots/the-elder-scrolls-blades/upgrade__skill-tree-detail.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "modal",
+        "label": "dialogue",
+        "path": "screenshots/the-elder-scrolls-blades/modal__dialogue.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "settings",
+        "label": "settings screen",
+        "path": "screenshots/the-elder-scrolls-blades/settings__settings-screen.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "menu",
+        "label": "building menu",
+        "path": "screenshots/the-elder-scrolls-blades/menu__building-menu.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      }
+    ],
+    "rating": 0
+  },
+  {
+    "slug": "the-seven-deadly-sins-grand-cross",
+    "name": "The Seven Deadly Sins: Grand Cross",
+    "developer": "netmarble",
+    "genre": "strategy-td",
+    "orientation": "portrait",
+    "tone": "dark",
+    "art_style": "fantasy, medieval",
+    "hud_pattern": "real-ui-captures (hud, modal, shop, upgrade)",
+    "nav_pattern": "mobile-lobby-and-menus",
+    "button_style": "mobile-touch-tactile",
+    "typography": "mobile-legible-hierarchy",
+    "monetization_ui": "mobile-shop-and-rewards",
+    "dominant_colors": [
+      "#37261f",
+      "#150d09",
+      "#57443b",
+      "#756a69"
+    ],
+    "key_takeaway": "Real full-screen mobile UI captures from Interface In Game covering: hud, modal, shop, upgrade.",
+    "screenshots": [
+      "screenshots/the-seven-deadly-sins-grand-cross/shop__coin-shop.jpg",
+      "screenshots/the-seven-deadly-sins-grand-cross/hud__configuring-game-info.jpg",
+      "screenshots/the-seven-deadly-sins-grand-cross/upgrade__change-hero.jpg",
+      "screenshots/the-seven-deadly-sins-grand-cross/modal__achievement-unlocked.jpg",
+      "screenshots/the-seven-deadly-sins-grand-cross/upgrade__hero-2.jpg",
+      "screenshots/the-seven-deadly-sins-grand-cross/upgrade__skill-rank-up-tiers.jpg"
+    ],
+    "screens": [
+      {
+        "type": "shop",
+        "label": "coin shop",
+        "path": "screenshots/the-seven-deadly-sins-grand-cross/shop__coin-shop.jpg",
+        "orientation": "portrait",
+        "width": 304,
+        "height": 540
+      },
+      {
+        "type": "hud",
+        "label": "configuring game info",
+        "path": "screenshots/the-seven-deadly-sins-grand-cross/hud__configuring-game-info.jpg",
+        "orientation": "portrait",
+        "width": 284,
+        "height": 540
+      },
+      {
+        "type": "upgrade",
+        "label": "change hero",
+        "path": "screenshots/the-seven-deadly-sins-grand-cross/upgrade__change-hero.jpg",
+        "orientation": "portrait",
+        "width": 305,
+        "height": 540
+      },
+      {
+        "type": "modal",
+        "label": "achievement unlocked",
+        "path": "screenshots/the-seven-deadly-sins-grand-cross/modal__achievement-unlocked.jpg",
+        "orientation": "portrait",
+        "width": 304,
+        "height": 540
+      },
+      {
+        "type": "upgrade",
+        "label": "hero 2",
+        "path": "screenshots/the-seven-deadly-sins-grand-cross/upgrade__hero-2.jpg",
+        "orientation": "portrait",
+        "width": 305,
+        "height": 540
+      },
+      {
+        "type": "upgrade",
+        "label": "skill rank up tiers",
+        "path": "screenshots/the-seven-deadly-sins-grand-cross/upgrade__skill-rank-up-tiers.jpg",
+        "orientation": "portrait",
+        "width": 304,
+        "height": 540
+      }
+    ],
+    "rating": 0
+  },
+  {
+    "slug": "thumper",
+    "name": "Thumper",
+    "developer": "drool",
+    "genre": "arcade",
+    "orientation": "landscape",
+    "tone": "dark",
+    "art_style": "modern",
+    "hud_pattern": "real-ui-captures (hud, menu, settings)",
+    "nav_pattern": "mobile-lobby-and-menus",
+    "button_style": "mobile-touch-tactile",
+    "typography": "mobile-legible-hierarchy",
+    "monetization_ui": "mobile-shop-and-rewards",
+    "dominant_colors": [
+      "#100000",
+      "#4e0a0d",
+      "#3f0001",
+      "#7b252a"
+    ],
+    "key_takeaway": "Real full-screen mobile UI captures from Interface In Game covering: hud, menu, settings.",
+    "screenshots": [
+      "screenshots/thumper/menu__main-menu.jpg",
+      "screenshots/thumper/hud__controls-gamepad.jpg",
+      "screenshots/thumper/settings__leaderboards.jpg",
+      "screenshots/thumper/menu__pause-menu.jpg",
+      "screenshots/thumper/hud__exit-game.jpg",
+      "screenshots/thumper/hud__level-selection.jpg"
+    ],
+    "screens": [
+      {
+        "type": "menu",
+        "label": "main menu",
+        "path": "screenshots/thumper/menu__main-menu.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "hud",
+        "label": "controls gamepad",
+        "path": "screenshots/thumper/hud__controls-gamepad.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "settings",
+        "label": "leaderboards",
+        "path": "screenshots/thumper/settings__leaderboards.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "menu",
+        "label": "pause menu",
+        "path": "screenshots/thumper/menu__pause-menu.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "hud",
+        "label": "exit game",
+        "path": "screenshots/thumper/hud__exit-game.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "hud",
+        "label": "level selection",
+        "path": "screenshots/thumper/hud__level-selection.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      }
+    ],
+    "rating": 0
+  },
+  {
+    "slug": "toca-life-world",
+    "name": "Toca Life World",
+    "developer": "toca-boca",
+    "genre": "strategy-td",
+    "orientation": "landscape",
+    "tone": "light",
+    "art_style": "cartoon",
+    "hud_pattern": "real-ui-captures (hud, menu, shop, upgrade)",
+    "nav_pattern": "mobile-lobby-and-menus",
+    "button_style": "mobile-touch-tactile",
+    "typography": "mobile-legible-hierarchy",
+    "monetization_ui": "mobile-shop-and-rewards",
+    "dominant_colors": [
+      "#e0f4fb",
+      "#eaf8fd",
+      "#dcf0f7",
+      "#dbf5fc"
+    ],
+    "key_takeaway": "Real full-screen mobile UI captures from Interface In Game covering: hud, menu, shop, upgrade.",
+    "screenshots": [
+      "screenshots/toca-life-world/menu__character-select-menu.jpg",
+      "screenshots/toca-life-world/shop__grocery-store.jpg",
+      "screenshots/toca-life-world/hud__world-level-select.jpg",
+      "screenshots/toca-life-world/upgrade__character-customization-age.jpg",
+      "screenshots/toca-life-world/menu__home.jpg",
+      "screenshots/toca-life-world/menu__start-screen.jpg"
+    ],
+    "screens": [
+      {
+        "type": "menu",
+        "label": "character select menu",
+        "path": "screenshots/toca-life-world/menu__character-select-menu.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "shop",
+        "label": "grocery store",
+        "path": "screenshots/toca-life-world/shop__grocery-store.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "hud",
+        "label": "world level select",
+        "path": "screenshots/toca-life-world/hud__world-level-select.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "upgrade",
+        "label": "character customization age",
+        "path": "screenshots/toca-life-world/upgrade__character-customization-age.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "menu",
+        "label": "home",
+        "path": "screenshots/toca-life-world/menu__home.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "type": "menu",
+        "label": "start screen",
+        "path": "screenshots/toca-life-world/menu__start-screen.jpg",
+        "orientation": "landscape",
+        "width": 960,
+        "height": 540
+      }
+    ],
+    "rating": 0
+  }
+]
